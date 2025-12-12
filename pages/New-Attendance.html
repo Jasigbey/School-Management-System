@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Management System</title>
+  
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo biz.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo biz.png">
+    <link rel="shortcut icon" href="/assets/images/logo biz.png">
+
+    <link rel="stylesheet" href="/css/New-enrollment.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="header-section">
+    <div class="left-side">
+      <div class="logo-2">
+        <img src="/assets/images/logo biz.png" alt="" />
+      </div>
+
+      <div class="back-button">
+        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+      </div>
+    </div>
+
+    <div class="right-side">
+      <div class="search-bar">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Search" />
+      </div>
+
+      <div class="notification-button">
+        <i class="fa fa-bell"></i>
+      </div>
+
+      <div class="profile-button">
+        <i class="fa fa-user-circle"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="page">
+    <div class="Navigation-section">
+      <div style="
+            width: 200px;
+            display: flex;
+            align-items: center;
+          ">
+          <svg class="BI" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64px" height="64px" viewBox="0 0 64 64" version="1.1"><rect fill="#030712" cx="32" width="64" height="64" cy="32" r="32"/><text x="50%" y="50%" style="color: #FFFFFF; line-height: 1;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;" alignment-baseline="middle" text-anchor="middle" font-size="28" font-weight="400" dy=".1em" dominant-baseline="middle" fill="#FFFFFF">BI</text></svg>
+        <div style="
+            width: 2px; height: 40px;
+            background-color: #e0e0e0; margin: 0 15px
+            "></div>
+
+        <div style="display: block; margin-left: 20px">
+          <div class="active-school" style="color: grey">Active School</div>
+          <div class="school-name" style="color: grey">Bridge International</div>
+        </div>
+      </div>
+
+      <ul style="
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: left;
+          ">
+        <li>
+          <button style="margin-top: 20px" onclick="window.location.href='SSMP.html'">
+            <i class="fa fa-home" aria-hidden="true" style="margin-right: 10px"></i>Dashboard
+          </button>
+        </li>
+        <li>
+          <button class="active" onclick="window.location.href='attendance.html'" aria-current="page">
+            <i class="fa fa-tasks" aria-hidden="true" style="margin-right: 10px"></i>Attendance
+          </button>
+        </li>
+        <li>
+          <div>Academic Management</div>
+        </li>
+        <li>
+          <button onclick="window.location.href='Enrollment.html'" >
+            <i class="fa fa-graduation-cap" aria-hidden="true" style="margin-right: 10px"></i>Enrollment
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Students.html'">
+            <i class="fa fa-users" aria-hidden="true" style="margin-right: 10px"></i>Students
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='classroom.html'">
+            <i class="fa fa-building" aria-hidden="true" style="margin-right: 10px"></i>classrooms
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Terminal-Reports.html'">
+            <i class="fa fa-book" aria-hidden="true" style="margin-right: 10px"></i>Terminal Reports
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Terminal-Reports.html'">
+            <i class="fa fa-book" aria-hidden="true" style="margin-right: 10px"></i>Staff Earnings
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Terminal-Reports.html'">
+            <i class="fa fa-book" aria-hidden="true" style="margin-right: 10px"></i>Exams
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="Dashboard-section">
+      <div class="link">
+        Attendance > Create
+      </div>
+
+      <h2 class="title">Create Attendance</h2>
+
+      <form class="form-grid">
+
+
+        <div class="form-group">
+          <label>Term <span>*</span></label>
+          <select>
+            <option value="">2025/2026, 1st Term</option>
+            <option value="">2025/2026, 2nd Term</option>
+            <option value="">2025/2026, 3rd Term</option>
+          </select>
+        </div>
+
+      
+
+        <div class="form-group">
+          <label>Classroom <span>*</span></label>
+          <select>
+            <option value="">Select an option</option>
+            <option value="">Kindergarten A</option>
+            <option value="">Basic 1 A</option>
+            <option value="">Basic 1 B</option>
+            <option value="">Basic 2 A </option>
+            <option value="">Basic 2 B</option>
+            <option value="">Basc 3 A</option>
+            <option value="">Basc 3 B</option>
+            <option value="">Basic 4 A</option>
+            <option value="">Basic 4 B</option>
+            <option value="">Basic 5 A</option>
+            <option value="">Basic 5 B</option>
+            <option value="">Basic 6 A</option>
+            <option value="">Basic 6 B</option>
+            <option value="">JHS 1 A</option>
+            <option value="">JHS 1 B</option>
+            <option value="">JHS 2 A</option>
+            <option value="">JHS 2 B</option>
+            <option value="">JHS 3 A</option>
+            <option value="">JHS 3 B</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Date <span>*</span></label>
+          <input type="date">
+        </div>
+
+        <div class="form-group">
+          <label>Department <span>*</span></label>
+          <select>
+            <option>Select Option </option>
+            <option>Kindergarten</option>
+            <option>Basic 1</option>
+            <option>Basic 2</option>
+            <option>Basic 3</option>
+            <option>Basic 4</option>
+            <option>Basic 5</option>
+            <option>Basic 6</option>
+            <option>JHS 1</option>
+            <option>JHS 2</option>
+            <option>JHS 3</option>
+          </select>
+        </div>
+
+        <div class="form-group full">
+          <label>Remarks</label>
+          <textarea placeholder="Write notes here..."></textarea>
+        </div>
+
+      </form>
+
+      <div class="button-row">
+        <button class="btn primary">Create</button>
+        <button class="btn secondary">Create & create another</button>
+        <button class="btn cancel">Cancel</button>
+      </div>
+    </div>
+  </div>
+  </div>
+  </div>
+
+
+  </div>
+  </div>
+  <script src="common.js"></script>
+</body>
+
+</html>
+
+
+
+

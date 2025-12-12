@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>School Management System</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo biz.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo biz.png">
+    <link rel="shortcut icon" href="/assets/images/logo biz.png">
+
+    <link rel="stylesheet" href="/css/Dashboard.css" />
+    <link rel="stylesheet" href="/css/common.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans+Georgian:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="header-section">
+      <div class="left-side">
+        <div class="logo-2">
+          <img src="/assets/images/logo biz.png" alt="" />
+        </div>
+
+        <div class="back-button">
+          <i class="fa fa-chevron-left" aria-hidden="true"></i>
+        </div>
+      </div>
+
+      <div class="right-side">
+        <div class="search-bar">
+          <i class="fa fa-search"></i>
+          <input type="text" placeholder="Search" />
+        </div>
+
+        <div class="notification-button">
+          <i class="fa fa-bell"></i>
+        </div>
+
+        <div class="profile-button">
+          <i class="fa fa-user-circle"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="page">
+      <div class="Navigation-section">
+        <div style="
+            width: 200px;
+            display: flex;
+            align-items: center;
+          ">
+          <svg class="BI" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64px" height="64px" viewBox="0 0 64 64" version="1.1"><rect fill="#030712" cx="32" width="64" height="64" cy="32" r="32"/><text x="50%" y="50%" style="color: #FFFFFF; line-height: 1;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;" alignment-baseline="middle" text-anchor="middle" font-size="28" font-weight="400" dy=".1em" dominant-baseline="middle" fill="#FFFFFF">BI</text></svg>
+        <div style="
+            width: 2px; height: 40px;
+            background-color: #e0e0e0; margin: 0 15px
+            "></div>
+
+        <div style="display: block; margin-left: 20px">
+          <div class="active-school" style="color: grey">Active School</div>
+          <div class="school-name" style="color: grey">Bridge International</div>
+        </div>
+      </div>
+
+        <ul
+          style="
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: left;
+          "
+        >
+          <li>
+            <button
+              class="active"
+              aria-current="page"
+              style="margin-top: 20px"
+              onclick="window.location.href='Dashboard.html'"
+            >
+              <i
+                class="fa fa-home"
+                aria-hidden="true"
+              ></i
+              >Dashboard
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='attendance.html'">
+              <i
+                class="fa fa-tasks"
+                aria-hidden="true"
+              ></i
+              >Attendance
+            </button>
+          </li>
+          <li>
+            <div>Academic Management</div>
+          </li>
+          <li>
+            <button onclick="window.location.href='Enrollment.html'">
+              <i
+                class="fa fa-graduation-cap"
+                aria-hidden="true"
+              ></i
+              >Enrollment
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='Students.html'">
+              <i
+                class="fa fa-users"
+                aria-hidden="true"
+              ></i
+              >Students
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='classroom.html'">
+              <i
+                class="fa fa-building"
+                aria-hidden="true"
+              ></i
+              >classrooms
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='Terminal-Reports.html'">
+              <i
+                class="fa fa-book"
+                aria-hidden="true"
+              ></i
+              >Terminal Reports
+            </button>
+          </li>
+                    <li>
+                      <button onclick="window.location.href='Fees-setup.html'"><i class="fa fa-money-bill" aria-hidden="true"></i>Fees Management</button>
+                    </li>
+          <li>
+            <button onclick="window.location.href='Staff-Earnings.html'">
+              <i class='fas fa-money-check-alt'></i>Staff Earnings
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='Exam-Timetable.html'">
+              <i class="fa fa-pencil" aria-hidden="true"></i>Exams Timetable
+            </button>
+          </li>
+         
+          <li>
+            <button onclick="window.location.href='Announcemets.html'">
+              <i class="fa fa-bullhorn" aria-hidden="true"></i>Announcements
+            </button>
+          </li>
+
+        </ul>
+      </div>
+
+      <div class="Dashboard-section">
+        <div
+          style="
+            font-size: 25px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+          "
+        >
+          School Dashboard
+        </div>
+        <div style="display: flex; height: 200px; margin-top: 20px">
+          <div
+            style="
+              height: 150px;
+              width: 420px;
+              margin-left: 20px;
+              border-radius: 20px;
+              border: 1px solid gainsboro;
+              padding: 30px;
+              background-color: white;
+            "
+          >
+            <div class="welcome-div" style="display: flex; gap: 10px">
+              <div>
+                <i
+                  class="fa fa-user-circle"
+                  style="color: gray; font-size: 27px"
+                ></i>
+              </div>
+
+              <div>
+                <div style="font-weight: bold; font-size: 22px">
+                  Welcome, Head Master
+                </div>
+                <div id="current-date-time">Monday,November 24, 2025</div>
+              </div>
+            </div>
+
+            <div
+              class="button-div"
+              style="display: flex; margin-top: 20px; gap: 15px"
+            >
+              <button onclick="window.location.href='students.html'">
+                <i
+                  class="fa fa-users"
+                  aria-hidden="true"
+                  style="margin-right: 5px"
+                ></i
+                >Students
+              </button>
+              <button onclick="window.location.href='attendance.html'">
+                <a href=""></a
+                ><i
+                  class="fa fa-tasks"
+                  aria-hidden="true"
+                  style="margin-right: 5px"
+                ></i
+                >Attendance
+              </button>
+              <button onclick="window.location.href='Exam-Timetable.html'">
+                <i
+                  class="fa fa-calendar"
+                  aria-hidden="true"
+                  style="margin-right: 10px"
+                ></i
+                >Timetables
+              </button>
+            </div>
+          </div>
+
+          <div
+            style="
+              height: 150px;
+              width: 440px;
+              margin-left: 20px;
+              border-radius: 20px;
+              border: 1px solid gainsboro;
+              background-color: white;
+              display: flex;
+              flex-direction: column;
+              padding: 10px;
+            "
+          >
+            <div style="height: 40px; display: flex; padding: 10px">
+              <div
+                style="
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  font-size: 30px;
+                "
+              >
+                <i
+                  class="fa fa-calendar"
+                  aria-hidden="true"
+                  style="margin-right: 10px"
+                ></i>
+              </div>
+              <div>
+                <div style="font-weight: bold; font-size: 22px">
+                  Current Term
+                </div>
+                <div>2025/2026, 1st Term (2025/2026)</div>
+              </div>
+            </div>
+            <div
+              style="
+                height: 15px;
+                display: flex;
+                justify-content: space-between;
+              "
+            >
+              <div>Term</div>
+              <div>81%</div>
+            </div>
+            <div style="height: 20px">
+              <progress
+                value="80"
+                max="100"
+                style="height: 20px; width: 430px"
+              ></progress>
+            </div>
+
+            <div
+              style="
+                height: 50px;
+                display: flex;
+                justify-content: space-between;
+              "
+            >
+              <div>Sep 1, 2025</div>
+              <div>Dec 15,2025</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="Stats-section">
+          <div class="box-styling">
+            <div style="font-size: 15px; color: gray">Total Students</div>
+            <div style="font-size: 40px">17</div>
+            <div style="color: green">
+              <i
+                class="fa fa-graduation-cap"
+                aria-hidden="true"
+                style="margin-right: 10px"
+              ></i
+              >Active Students
+            </div>
+          </div>
+
+          <div class="box-styling">
+            <div style="color: gray">classrooms</div>
+            <div style="font-size: 40px">7</div>
+            <div style="color: blue">
+              <i
+                class="fa fa-home"
+                aria-hidden="true"
+                style="margin-right: 10px"
+              ></i
+              >Active classrooms
+            </div>
+          </div>
+
+          <div class="box-styling">
+            <div style="color: gray">Current Term Enrollment</div>
+            <div style="font-size: 40px">17</div>
+            <div style="color: orange">
+              <i
+                class="fa fa-file-text"
+                aria-hidden="true"
+                style="margin-right: 10px"
+              ></i
+              >2025/2026, 1st Term <br />(2025/2026)
+            </div>
+          </div>
+
+          <div class="box-styling">
+            <div style="color: gray">Attendance Rate</div>
+            <div style="font-size: 40px">81.3%</div>
+            <div style="color: orange">
+              <i
+                class="fa fa-tasks"
+                aria-hidden="true"
+                style="margin-right: 10px"
+              ></i
+              >16 attendance sessions
+            </div>
+          </div>
+        </div>
+
+        <div class="Attendance-Tracking">
+          <div>Attendance Tracking Dashboard</div>
+          <hr style="margin-left: -10px" />
+
+          <div class="Attendance-stats">
+            <div class="box-styling" style="color: gray">
+              <div>Today's Attendance</div>
+              <div style="font-size: 40px">0%</div>
+              <div>0/7 classes</div>
+              <div>Nov 25,2025</div>
+            </div>
+
+            <div class="box-styling" style="color: gray">
+              <div>This Week</div>
+              <div style="font-size: 40px">0%</div>
+              <div>0/35 expected</div>
+              <div>Nov 24 - Nov 30,2025</div>
+            </div>
+
+            <div class="box-styling" style="color: gray">
+              <div>This Month</div>
+              <div style="font-size: 40px">0%</div>
+              <div>0/-161 expected</div>
+              <div>November 2025</div>
+            </div>
+          </div>
+
+          <div class="Class-Update">
+            <div>
+              <h2 style="color: red">Classes Missing Attendance Today(7)</h2>
+
+              <div>
+                <table class="Class-Update-Table">
+                  <tr style="background-color: whitesmoke">
+                    <th>CLASSES</th>
+                    <th>TEACHER</th>
+                    <th>LEVEL</th>
+                  </tr>
+
+                  <tr>
+                    <td>Kindergarten A</td>
+                    <td>Head Master</td>
+                    <td>Kindergarten</td>
+                  </tr>
+
+                  <tr>
+                    <td>Basic 1 A</td>
+                    <td>Head Master</td>
+                    <td>Basic 1</td>
+                  </tr>
+
+                  <tr>
+                    <td>Basic 2 A</td>
+                    <td>John Doe</td>
+                    <td>Basic 2</td>
+                  </tr>
+
+                  <tr>
+                    <td>Basic 3 A</td>
+                    <td>Jane Smith</td>
+                    <td>Basic 3</td>
+                  </tr>
+
+                  <tr>
+                    <td>Basic 4 A</td>
+                    <td>Head Master</td>
+                    <td>Basic 4</td>
+                  </tr>
+
+                  <tr>
+                    <td>Basic 5 A</td>
+                    <td>No teacher assigned</td>
+                    <td>Basic 4</td>
+                  </tr>
+
+                  <tr>
+                    <td>Basic 6 A</td>
+                    <td>John Doe</td>
+                    <td>Basic 6</td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+
+            <div>
+              <h2>Classes with Least Attendance</h2>
+              <div>
+                <table class="Class-Update-Table" style="border-radius: 10px">
+                  <tr style="background-color: whitesmoke">
+                    <th>CLASSES</th>
+                    <th>TEACHER</th>
+                    <th>DAYS TAKEN</th>
+                  </tr>
+
+                  <tr>
+                    <td>Kindergarten A</td>
+                    <td>Head Master</td>
+                    <td>0/5 days</td>
+                  </tr>
+
+                  <tr>
+                    <td>Basic 1 A</td>
+                    <td>Head Master</td>
+                    <td>0/5 days</td>
+                  </tr>
+
+                  <tr>
+                    <td>Basic 2 A</td>
+                    <td>John Doe</td>
+                    <td>0/5 days</td>
+                  </tr>
+
+                  <tr>
+                    <td>Basic 3 A</td>
+                    <td>Jane Smith</td>
+                    <td>0/5 days</td>
+                  </tr>
+
+                  <tr>
+                    <td>Basic 4 A</td>
+                    <td>Head Master</td>
+                    <td>0/5 days</td>
+                  </tr>
+
+                  <tr>
+                    <td>Basic 5 A</td>
+                    <td>No teacher assigned</td>
+                    <td>0/5 days</td>
+                  </tr>
+
+                  <tr>
+                    <td>Basic 6 A</td>
+                    <td>John Doe</td>
+                    <td>0/5 days</td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="User-Engagement-Dashboard">
+            <h3>User Engagement Dashboard</h3>
+            <hr />
+            <p style="color: green">Most Active Users(Last 30 Days)</p>
+            <table class="Class-Update-Table" style="border-radius: 10px">
+              <tr style="background-color: whitesmoke">
+                <th>RANK</th>
+                <th>USER</th>
+                <th>ROLE</th>
+                <th>ACTIVITIES</th>
+              </tr>
+
+              <tr>
+                <td>#1</td>
+                <td>Head Master</td>
+                <td><span class="role">admin</span></td>
+                <td>214 activities</td>
+              </tr>
+            </table>
+
+            <p style="margin-top: 20px">Recently Active Users</p>
+            <table class="Class-Update-Table" style="border-radius: 10px">
+              <tr style="background-color: whitesmoke">
+                <th>USER</th>
+                <th>ROLE</th>
+                <th>LAST ACTIVITY</th>
+                <th>STATUS</th>
+              </tr>
+
+              <tr>
+                <td>Head Master</td>
+                <td><span class="role">admin</span></td>
+                <td>3 hours ago</td>
+                <td><span class="status">Inactive</span></td>
+              </tr>
+
+              <tr>
+                <td>John Doe</td>
+                <td><span class="role">teacher</span></td>
+                <td>1 month ago</td>
+                <td><span class="status">Inactive</span></td>
+              </tr>
+
+              <tr>
+                <td>Alisha Brown</td>
+                <td><span class="role">Student</span></td>
+                <td>1 week ago</td>
+                <td><span class="status">Inactive</span></td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="Academic-Calendar">
+            <div class="left-div">
+              <div class="first-academic-div">
+                <div>Academic Calendar</div>
+                <div><span class="status">18 days remaining</span></div>
+              </div>
+
+              <div class="first-academic-div">
+                <div>Term Progress</div>
+                <div><span class="text-col">83%</span></div>
+              </div>
+              <progress value="83" max="100" style="width: 400px"></progress>
+
+              <div class="first-academic-div">
+                <div>2025/2026, 1st Term</div>
+                <div><span>Sep 1 - Dec 15</span></div>
+              </div>
+
+              <div class="first-academic-div">
+                <div>2025/2026, 2nd Term</div>
+                <div><span>Jan 10 - Apr 15</span></div>
+              </div>
+
+              <div class="first-academic-div">
+                <div>2025/2026, 3rd Term (Promotion Term)</div>
+                <div><span>May 1 - Jul 31</span></div>
+              </div>
+
+              <p><a href="">View full academic Calendar →</a></p>
+            </div>
+
+            <div class="right-div">
+              <h3>Upcoming Holidays</h3>
+              <div class="update-holidays">
+                No Upcoming holidays scheduled in the next 60 days
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="common.js"></script>
+  <script<script src="auth.js"></script><script<script src="admin-auth.js"></script><script src="SSMP.js"></script>
+</html>
+
+
+
+
+

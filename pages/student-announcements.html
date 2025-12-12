@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Announcements - Student Portal</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo biz.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo biz.png">
+    <link rel="shortcut icon" href="/assets/images/logo biz.png">
+
+    <link rel="stylesheet" href="/css/student-portal.css" />
+    <link rel="stylesheet" href="/css/common.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body>
+    <div class="header-section">
+      <div class="left-side">
+        <div class="logo-2"><img src="/assets/images/logo biz.png" alt="" /></div>
+        <div class="back-button"><i class="fa fa-chevron-left"></i></div>
+      </div>
+      <div class="right-side">
+        <div class="search-bar"><i class="fa fa-search"></i><input type="text" placeholder="Search..." /></div>
+        <div class="notification-button"><i class="fa fa-bell"></i></div>
+        <div class="profile-button"><i class="fa fa-user-circle"></i></div>
+      </div>
+    </div>
+    <div class="page">
+      <div class="Navigation-section">
+        <div style="width: 200px; display: flex; align-items: center;">
+          <svg class="BI" width="64px" height="64px" viewBox="0 0 64 64"><rect fill="#030712" cx="32" width="64" height="64" cy="32" r="32"/><text x="50%" y="50%" style="color: #FFFFFF; font-size: 28;" alignment-baseline="middle" text-anchor="middle" fill="#FFFFFF">BI</text></svg>
+          <div style="width: 2px; height: 40px; background-color: #e0e0e0; margin: 0 15px"></div>
+          <div style="display: block; margin-left: 20px">
+            <div class="active-school" style="color: grey">Student Portal</div>
+            <div class="school-name" style="color: grey">Bridge International</div>
+          </div>
+        </div>
+        <ul style="display: flex; flex-direction: column; gap: 10px; text-align: left;">
+          <li><button style="margin-top: 20px" onclick="window.location.href='student-dashboard.html'"><i class="fa fa-home"></i>Dashboard</button></li>
+          <li><button onclick="window.location.href='student-profile.html'"><i class="fa fa-user"></i>My Profile</button></li>
+          <li><button onclick="window.location.href='student-attendance.html'"><i class="fa fa-check-circle"></i>My Attendance</button></li>
+          <li><button onclick="window.location.href='student-grades.html'"><i class="fa fa-graduation-cap"></i>My Grades</button></li>
+          <li><button onclick="window.location.href='student-timetable.html'"><i class="fa fa-calendar"></i>My Timetable</button></li>
+          <li><button onclick="window.location.href='student-courses.html'"><i class="fa fa-book"></i>My Courses</button></li>
+          <li><button onclick="window.location.href='student-fees.html'"><i class="fa fa-money-bill"></i>My Fees</button></li>
+          <li><button class="active" onclick="window.location.href='student-announcements.html'"><i class="fa fa-bullhorn"></i>Announcements</button></li>
+          <li><button onclick="window.location.href='student-calendar.html'"><i class="fa fa-calendar-alt"></i>Academic Calendar</button></li>
+          <li style="margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;"><button onclick="logout()" style="color: #ff6b6b;"><i class="fa fa-sign-out-alt"></i>Logout</button></li>
+        </ul>
+      </div>
+      <div class="Dashboard-section">
+        <div class="content-section">
+          <h2><i class="fa fa-bullhorn" style="margin-right: 10px;"></i>School Announcements</h2>
+          <div style="display: flex; flex-direction: column; gap: 20px; margin-top: 20px;">
+            <div style="border: 1px solid #e0e0e0; border-radius: 10px; padding: 20px; background: #fff;">
+              <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 10px;">
+                <h3 style="font-size: 18px; font-weight: 600;">Term Break Notice</h3>
+                <span style="color: #999; font-size: 14px;">2 days ago</span>
+              </div>
+              <p style="color: #666; line-height: 1.6; margin-bottom: 10px;">School will be closed from December 20th to January 5th for the holiday break. Classes will resume on January 6th, 2026. Have a safe and happy holidays!</p>
+              <div style="display: flex; gap: 10px;">
+                <span style="background: #123249; color: #ffffff; padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: 600;">General</span>
+              </div>
+            </div>
+
+            <div style="border: 1px solid #e0e0e0; border-radius: 10px; padding: 20px; background: #fff;">
+              <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 10px;">
+                <h3 style="font-size: 18px; font-weight: 600;">Examination Schedule Released</h3>
+                <span style="color: #999; font-size: 14px;">5 days ago</span>
+              </div>
+              <p style="color: #666; line-height: 1.6; margin-bottom: 10px;">The final examination schedule for the first term has been released. Examinations will begin on December 10th and continue through December 15th. Please check your timetable for specific exam dates and times.</p>
+              <div style="display: flex; gap: 10px;">
+                <span style="background: #123249; color: #ffffff; padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: 600;">Examinations</span>
+              </div>
+            </div>
+
+            <div style="border: 1px solid #e0e0e0; border-radius: 10px; padding: 20px; background: #fff;">
+              <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 10px;">
+                <h3 style="font-size: 18px; font-weight: 600;">Fee Payment Reminder</h3>
+                <span style="color: #999; font-size: 14px;">1 week ago</span>
+              </div>
+              <p style="color: #666; line-height: 1.6; margin-bottom: 10px;">This is a reminder that all outstanding fees for the first term must be paid by December 1st, 2025. Please visit the finance office or make payment through the online portal.</p>
+              <div style="display: flex; gap: 10px;">
+                <span style="background: #123249; color: #ffffff; padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: 600;">Fees</span>
+              </div>
+            </div>
+
+            <div style="border: 1px solid #e0e0e0; border-radius: 10px; padding: 20px; background: #fff;">
+              <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 10px;">
+                <h3 style="font-size: 18px; font-weight: 600;">Science Fair 2025</h3>
+                <span style="color: #999; font-size: 14px;">2 weeks ago</span>
+              </div>
+              <p style="color: #666; line-height: 1.6; margin-bottom: 10px;">The annual science fair will be held on November 30th, 2025. All students are encouraged to participate. Registration forms are available at the science department.</p>
+              <div style="display: flex; gap: 10px;">
+                <span style="background: #123249; color: #ffffff; padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: 600;">Events</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="student-auth.js"></script>
+    <script src="common.js"></script>
+    <script>function logout(){if(confirm('Logout?')){localStorage.removeItem('schoolsys_user');window.location.href='student-login.html';}}</script>
+  </body>
+</html>
+
+
+

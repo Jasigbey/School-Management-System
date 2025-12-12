@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Attendance - School Management System</title>
+  
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo biz.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo biz.png">
+    <link rel="shortcut icon" href="/assets/images/logo biz.png">
+
+    <link rel="stylesheet" href="/css/New-enrollment.css">
+  <link rel="stylesheet" href="/css/common.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="header-section">
+    <div class="left-side">
+      <div class="logo-2">
+        <img src="/assets/images/logo biz.png" alt="" />
+      </div>
+
+      <div class="back-button">
+        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+      </div>
+    </div>
+
+    <div class="right-side">
+      <div class="search-bar">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Search" />
+      </div>
+
+      <div class="notification-button">
+        <i class="fa fa-bell"></i>
+      </div>
+
+      <div class="profile-button">
+        <i class="fa fa-user-circle"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="page">
+    <div class="Navigation-section">
+      <div style="
+            width: 200px;
+            display: flex;
+            align-items: center;
+          ">
+          <svg class="BI" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64px" height="64px" viewBox="0 0 64 64" version="1.1"><rect fill="#030712" cx="32" width="64" height="64" cy="32" r="32"/><text x="50%" y="50%" style="color: #FFFFFF; line-height: 1;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;" alignment-baseline="middle" text-anchor="middle" font-size="28" font-weight="400" dy=".1em" dominant-baseline="middle" fill="#FFFFFF">BI</text></svg>
+        <div style="
+            width: 2px; height: 40px;
+            background-color: #e0e0e0; margin: 0 15px
+            "></div>
+
+        <div style="display: block; margin-left: 20px">
+          <div class="active-school" style="color: grey">Active School</div>
+          <div class="school-name" style="color: grey">Bridge International</div>
+        </div>
+      </div>
+
+      <ul style="
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: left;
+          ">
+        <li>
+          <button style="margin-top: 20px" onclick="window.location.href='SSMP.html'">
+            <i class="fa fa-home" aria-hidden="true" style="margin-right: 10px"></i>Dashboard
+          </button>
+        </li>
+        <li>
+          <button class="active" onclick="window.location.href='attendance.html'" aria-current="page">
+            <i class="fa fa-tasks" aria-hidden="true" style="margin-right: 10px"></i>Attendance
+          </button>
+        </li>
+        <li>
+          <div>Academic Management</div>
+        </li>
+        <li>
+          <button onclick="window.location.href='Enrollment.html'" >
+            <i class="fa fa-graduation-cap" aria-hidden="true" style="margin-right: 10px"></i>Enrollment
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Students.html'">
+            <i class="fa fa-users" aria-hidden="true" style="margin-right: 10px"></i>Students
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='classroom.html'">
+            <i class="fa fa-building" aria-hidden="true" style="margin-right: 10px"></i>classrooms
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Terminal-Reports.html'">
+            <i class="fa fa-book" aria-hidden="true" style="margin-right: 10px"></i>Terminal Reports
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Terminal-Reports.html'">
+            <i class="fa fa-book" aria-hidden="true" style="margin-right: 10px"></i>Staff Earnings
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Terminal-Reports.html'">
+            <i class="fa fa-book" aria-hidden="true" style="margin-right: 10px"></i>Exams
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="Dashboard-section">
+      <div class="link">
+        Attendance > Edit
+      </div>
+
+      <h2 class="title">Edit Attendance</h2>
+
+      <form class="form-grid">
+        <div class="form-group">
+          <label>Term <span>*</span></label>
+          <select id="term">
+            <option value="2025/2026, 1st Term">2025/2026, 1st Term</option>
+            <option value="2025/2026, 2nd Term">2025/2026, 2nd Term</option>
+            <option value="2025/2026, 3rd Term">2025/2026, 3rd Term</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Classroom <span>*</span></label>
+          <select id="classroom">
+            <option value="">Select an option</option>
+            <option value="Kindergarten A">Kindergarten A</option>
+            <option value="Basic 1">Basic 1</option>
+            <option value="Basic 1 A">Basic 1 A</option>
+            <option value="Basic 1 B">Basic 1 B</option>
+            <option value="Basic 2">Basic 2</option>
+            <option value="Basic 2 A">Basic 2 A</option>
+            <option value="Basic 2 B">Basic 2 B</option>
+            <option value="Basic 3 A">Basic 3 A</option>
+            <option value="JHS 1">JHS 1</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Date <span>*</span></label>
+          <input type="date" id="date">
+        </div>
+
+        <div class="form-group">
+          <label>Session/Status <span>*</span></label>
+          <select id="status">
+            <option value="">Select Option</option>
+            <option value="Regular">Regular</option>
+            <option value="Special">Special</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Present Count <span>*</span></label>
+          <input type="number" id="present" min="0" placeholder="Number of present students">
+        </div>
+
+        <div class="form-group">
+          <label>Absent Count <span>*</span></label>
+          <input type="number" id="absent" min="0" placeholder="Number of absent students">
+        </div>
+
+        <div class="form-group full">
+          <label>Remarks</label>
+          <textarea id="remarks" placeholder="Write notes here..."></textarea>
+        </div>
+      </form>
+
+      <div class="button-row">
+        <button class="btn primary" id="updateBtn">Update</button>
+        <button class="btn secondary" id="updateAnotherBtn">Update & create another</button>
+        <button class="btn cancel" onclick="window.location.href='attendance.html'">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="common.js"></script>
+  <script<script src="auth.js"></script><script<script src="admin-auth.js"></script><script>
+    // Function to get URL parameters
+    function getUrlParameter(name) {
+      name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');
+      const regex = new RegExp('[\\?&]' + name + '=([^&#]*)');
+      const results = regex.exec(location.search);
+      return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
+    }
+
+    // Pre-fill form with data from URL parameters
+    document.addEventListener('DOMContentLoaded', () => {
+      const term = getUrlParameter('term');
+      const classroom = getUrlParameter('classroom');
+      const date = getUrlParameter('date');
+      const session = getUrlParameter('session');
+      const present = getUrlParameter('present');
+      const absent = getUrlParameter('absent');
+      const rate = getUrlParameter('rate');
+
+      // Pre-fill form fields
+      if (term) {
+        const termSelect = document.getElementById('term');
+        // Try exact match first
+        let found = false;
+        Array.from(termSelect.options).forEach(option => {
+          if (option.value === term || option.textContent.trim() === term) {
+            termSelect.value = option.value;
+            found = true;
+          }
+        });
+        
+        // If exact match not found, try partial match
+        if (!found) {
+          Array.from(termSelect.options).forEach(option => {
+            if (option.textContent.includes(term) || term.includes(option.textContent)) {
+              termSelect.value = option.value;
+            }
+          });
+        }
+      }
+
+      if (classroom) {
+        const classroomSelect = document.getElementById('classroom');
+        // Try exact match first
+        let found = false;
+        Array.from(classroomSelect.options).forEach(option => {
+          if (option.value === classroom || option.textContent.trim() === classroom) {
+            classroomSelect.value = option.value;
+            found = true;
+          }
+        });
+        
+        // If exact match not found, try partial match
+        if (!found) {
+          Array.from(classroomSelect.options).forEach(option => {
+            const optionText = option.textContent.trim().toLowerCase();
+            const classroomLower = classroom.toLowerCase();
+            if (optionText.includes(classroomLower) || classroomLower.includes(optionText.split(' ')[0])) {
+              classroomSelect.value = option.value;
+              found = true;
+            }
+          });
+        }
+      }
+
+      if (date) {
+        document.getElementById('date').value = date;
+      }
+
+      if (session) {
+        const statusSelect = document.getElementById('status');
+        statusSelect.value = session;
+        // If exact match not found, try to find partial match
+        if (!statusSelect.value && session) {
+          Array.from(statusSelect.options).forEach(option => {
+            if (option.textContent.toLowerCase().includes(session.toLowerCase()) || 
+                session.toLowerCase().includes(option.textContent.toLowerCase())) {
+              statusSelect.value = option.value;
+            }
+          });
+        }
+      }
+
+      if (present) {
+        document.getElementById('present').value = present.replace(/\D/g, ''); // Extract numbers only
+      }
+
+      if (absent) {
+        document.getElementById('absent').value = absent.replace(/\D/g, ''); // Extract numbers only
+      }
+
+      // Calculate rate automatically when present/absent changes
+      const presentInput = document.getElementById('present');
+      const absentInput = document.getElementById('absent');
+      
+      function calculateRate() {
+        const presentVal = parseInt(presentInput.value) || 0;
+        const absentVal = parseInt(absentInput.value) || 0;
+        const total = presentVal + absentVal;
+        if (total > 0) {
+          const calculatedRate = ((presentVal / total) * 100).toFixed(2);
+          // Store calculated rate for later use
+          document.getElementById('remarks').setAttribute('data-calculated-rate', calculatedRate);
+        }
+      }
+
+      presentInput.addEventListener('input', calculateRate);
+      absentInput.addEventListener('input', calculateRate);
+
+      // Update button functionality
+      document.getElementById('updateBtn').addEventListener('click', (e) => {
+        e.preventDefault();
+        updateAttendance();
+      });
+
+      document.getElementById('updateAnotherBtn').addEventListener('click', (e) => {
+        e.preventDefault();
+        updateAttendance(true);
+      });
+    });
+
+    // Update attendance function
+    function updateAttendance(createAnother = false) {
+      const term = document.getElementById('term').value;
+      const classroom = document.getElementById('classroom').value;
+      const date = document.getElementById('date').value;
+      const status = document.getElementById('status').value;
+      const present = document.getElementById('present').value;
+      const absent = document.getElementById('absent').value;
+      const remarks = document.getElementById('remarks').value;
+
+      // Validation
+      if (!term || !classroom || classroom === 'Select an option' || !date || !status || status === 'Select Option' || !present || !absent) {
+        alert('Please fill in all required fields');
+        return;
+      }
+
+      // Validate numbers
+      if (isNaN(present) || isNaN(absent) || parseInt(present) < 0 || parseInt(absent) < 0) {
+        alert('Please enter valid numbers for present and absent counts');
+        return;
+      }
+
+      // Get stored attendance data
+      const storedData = localStorage.getItem('editingAttendance');
+      let attendanceData = storedData ? JSON.parse(storedData) : {};
+
+      // Update attendance data
+      attendanceData.term = term;
+      attendanceData.classroom = classroom;
+      attendanceData.date = date;
+      attendanceData.status = status;
+      attendanceData.present = present;
+      attendanceData.absent = absent;
+      attendanceData.remarks = remarks;
+      
+      // Calculate rate
+      const total = parseInt(present) + parseInt(absent);
+      attendanceData.rate = total > 0 ? ((parseInt(present) / total) * 100).toFixed(2) + '%' : '0%';
+
+      // Store updated data
+      localStorage.setItem('updatedAttendance', JSON.stringify(attendanceData));
+      localStorage.setItem('attendanceUpdated', 'true');
+
+      // Show success message
+      alert('Attendance updated successfully!');
+      
+      if (createAnother) {
+        localStorage.removeItem('editingAttendance');
+        window.location.href = 'New-Attendance.html';
+      } else {
+        window.location.href = 'attendance.html';
+      }
+    }
+  </script>
+</body>
+
+</html>
+
+
+
+
+

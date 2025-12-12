@@ -1,0 +1,153 @@
+@import url("style.css");
+
+/* Page-specific layout */
+body {
+    font-family: 'Lato', 'Noto Sans', system-ui, Arial, sans-serif;
+    background: #f3f6f9;
+    color: #0f172a;
+}
+
+.header-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    background: #2563eb;
+    color: #fff
+}
+
+.header-section .left-side {
+    display: flex;
+    align-items: center;
+    gap: 16px
+}
+
+.header-section .logo {
+    font-weight: 700;
+    font-size: 1.1rem
+}
+
+.header-section .right-side {
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+.BI {
+  margin-left: 10px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.active-school {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.school-name {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08)
+}
+
+.search-bar i {
+    opacity: .95
+}
+
+.page {
+    display: flex;
+    gap: 20px;
+    padding: 18px
+}
+
+.Navigation-section {
+    width: 220px;
+    background: transparent;
+    padding: 12px
+}
+
+.Navigation-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0
+}
+
+.Navigation-section button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 0;
+    background: #fff
+}
+
+.Dashboard-section {
+    flex: 1;
+    padding: 12px
+}
+
+.Stats-section {
+    display: flex;
+    gap: 12px;
+    margin-top: 18px
+}
+
+.box-styling {
+    background: #fff;
+    padding: 12px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 6px 18px rgba(2, 6, 23, .04)
+}
+
+.Class-Update-Table {
+    width: 100%;
+    border-collapse: collapse
+}
+
+.Class-Update-Table th,
+.Class-Update-Table td {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+    text-align: left
+}
+
+/* Helpers */
+.Class-Update-Table tr {
+    transition: background .12s ease
+}
+
+.Navigation-section button {
+    cursor: pointer
+}
+
+/* Responsive tweaks */
+@media (max-width:900px) {
+    .page {
+        flex-direction: column
+    }
+
+    .Navigation-section {
+        width: 100%;
+        order: 2
+    }
+
+    .Dashboard-section {
+        order: 1
+    }
+
+    .search-bar input {
+        width: 140px
+    }
+}

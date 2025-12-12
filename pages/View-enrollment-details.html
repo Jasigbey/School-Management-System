@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Management System</title>
+  
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo biz.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo biz.png">
+    <link rel="shortcut icon" href="/assets/images/logo biz.png">
+
+    <link rel="stylesheet" href="css/View-enrollment-details.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+<body>
+  <div class="header-section">
+    <div class="left-side">
+      <div class="logo">SCHOOL MANAGEMENT SYSTEM</div>
+      <div class="back-button">
+        <i class="fa fa-chevron-left" aria-hidden="true" style="color: white;"></i>
+      </div>
+    </div>
+
+    <div class="right-side">
+      <div class="search-bar">
+        <i class="fa fa-search" aria-hidden="true" style="color: white;"></i>
+        <input type="text" name="search-bar" id="search" placeholder="Search" style="height: 20px;width: 250px; ">
+      </div>
+
+      <div class="notification-button">
+        <i class="fa fa-bell" aria-hidden="true" style="color: white;"></i>
+      </div>
+
+      <div class="profile-button"><i class="fa fa-user-circle" style="color: white; font-size: 24px;"></i></div>
+    </div>
+  </div>
+
+  <div class="page">
+    <div class="Navigation-section">
+      <div style="min-height: 50px; width: 200px; background-color: white; display: flex; align-items: center;">
+        <div style="width: 30px; height: 30px; background-color: grey; margin-left: 10px; border-radius: 30px;"> </div>
+
+        <div style="display: block; margin-left: 20px;">
+          <div style="color: grey;">Active School</div>
+          <div style="color: grey;">School name</div>
+        </div>
+      </div>
+
+      <ul style="display:flex; flex-direction: column; gap: 10px;text-align: left; ">
+        <li><button style="margin-top: 20px;"><i class="fa fa-home" aria-hidden="true"
+              style="margin-right: 10px;"></i>Dashboard</button></li>
+        <li><button><i class="fa fa-tasks" aria-hidden="true" style="margin-right:10px ;"></i>Attendance</button></li>
+        <li>
+          <div> Academic Management</div>
+        </li>
+        <li><button><i class="fa fa-graduation-cap" aria-hidden="true"
+              style="margin-right: 10px;"></i>Enrollment</button></li>
+        <li><button><i class="fa fa-users" aria-hidden="true" style="margin-right: 10px;"></i>Students</button></li>
+        <li><button> <i class="fa fa-building" aria-hidden="true" style="margin-right: 10px;"></i>classrooms</button>
+        </li>
+        <li><button onclick="window.location.href='Terminal-Reports.html'"><i class="fa fa-book" aria-hidden="true" style="margin-right: 10px;"></i>Terminal Reports</button></li>
+      </ul>
+    </div>
+
+    <div class="Dashboard-section">
+
+      <div class="dashboard-header">
+        <div>View Enrollment</div>
+        <div><a href="" class="edit-button">Edit</a></div>
+      </div>
+
+      <div class="student-info-section-1">
+        <div>Student information</div>
+
+        <div class="student-details">
+          <div >
+            <div class="division">
+              <div class="buttom-division">Admission Number</div>
+              <div><i class="fa fa-id-card-o" aria-hidden="true"></i>25095432</div>
+            </div>
+          
+            <div>
+              <div class="buttom-division">Student Name</div>
+              <div><i class="fa fa-user" aria-hidden="true"></i>Ashley Padberg</div>
+            </div>
+          </div>
+          
+          <div>
+          
+            <div class="division">
+              <div class="buttom-division">Date of Birth</div>
+              <div><i class="fa fa-calendar" aria-hidden="true"></i>10th Oct 2005</div>
+          
+            </div>
+          
+            <div>
+              <div class="buttom-division">Gender</div> 
+              <div><i class="fa fa-venus-mars" aria-hidden="true"></i> Female</div>
+          
+            </div>
+          </div>
+
+        </div>
+       
+
+
+
+
+  </div>
+
+    <div class="student-info-section-2">
+      <div>Enrollment Details</div>
+    
+      <div class="student-details">
+        <div>
+          <div class="division">
+            <div class="buttom-division">class Level</div>
+            <div class="box-styling"><i class="fa fa-graduation-cap" aria-hidden="true"></i>Kindergarten</div>
+          </div>
+    
+          <div class="division">
+            <div class="buttom-division">Classroom</div>
+            <div><i class="fa fa-user" aria-hidden="true"></i>Kindergarten A</div>
+          </div>
+
+          <div class="division">
+            <div class="buttom-division">Term</div>
+            <div class="box-styling-2"><i class="fa fa-calendar" aria-hidden="true"></i>2025/2026,1st Term</div>
+          
+          </div>
+        </div>
+    
+        <div>
+    
+          <div class="division">
+            <div class="buttom-division">Academic Year</div>
+            <div class="box-styling-3"><i class="fa fa-venus-mars" aria-hidden="true"></i> 2025/2026</div>
+    
+          </div>
+
+          <div class="division">
+            <div class="buttom-division">Enrollment Date</div>
+            <div><i class="fa fa-calendar" aria-hidden="true"></i>September 1,2025</div>
+          
+          </div>
+
+          <div>
+            <div class="buttom-division">Status</div>
+            <div class="box-styling-4"><i class="fa fa-venus-mars" aria-hidden="true"></i> active</div>
+          
+          </div>
+        </div>
+    
+      </div>
+    
+    
+    
+    
+    
+    </div>
+  </div>
+</body>
+
+</html>
+
+
+
+

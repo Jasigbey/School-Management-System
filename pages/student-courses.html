@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Courses - Student Portal</title>
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/assets/images/logo biz.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/assets/images/logo biz.png"
+    />
+    <link rel="shortcut icon" href="/assets/images/logo biz.png" />
+
+    <link rel="stylesheet" href="/css/student-portal.css" />
+    <link rel="stylesheet" href="/css/common.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="header-section">
+      <div class="left-side">
+        <div class="logo-2">
+          <img src="/assets/images/logo biz.png" alt="" />
+        </div>
+        <div class="back-button"><i class="fa fa-chevron-left"></i></div>
+      </div>
+      <div class="right-side">
+        <div class="search-bar">
+          <i class="fa fa-search"></i
+          ><input type="text" placeholder="Search..." />
+        </div>
+        <div class="notification-button"><i class="fa fa-bell"></i></div>
+        <div class="profile-button"><i class="fa fa-user-circle"></i></div>
+      </div>
+    </div>
+    <div class="page">
+      <div class="Navigation-section">
+        <div style="width: 200px; display: flex; align-items: center">
+          <svg class="BI" width="64px" height="64px" viewBox="0 0 64 64">
+            <rect
+              fill="#030712"
+              cx="32"
+              width="64"
+              height="64"
+              cy="32"
+              r="32"
+            />
+            <text
+              x="50%"
+              y="50%"
+              style="color: #ffffff; font-size: 28"
+              alignment-baseline="middle"
+              text-anchor="middle"
+              fill="#FFFFFF"
+            >
+              BI
+            </text>
+          </svg>
+          <div
+            style="
+              width: 2px;
+              height: 40px;
+              background-color: #e0e0e0;
+              margin: 0 15px;
+            "
+          ></div>
+          <div style="display: block; margin-left: 20px">
+            <div class="active-school" style="color: grey">Student Portal</div>
+            <div class="school-name" style="color: grey">
+              Bridge International
+            </div>
+          </div>
+        </div>
+        <ul
+          style="
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: left;
+          "
+        >
+          <li>
+            <button
+              style="margin-top: 20px"
+              onclick="window.location.href='student-dashboard.html'"
+            >
+              <i class="fa fa-home"></i>Dashboard
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='student-profile.html'">
+              <i class="fa fa-user"></i>My Profile
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='student-attendance.html'">
+              <i class="fa fa-check-circle"></i>My Attendance
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='student-grades.html'">
+              <i class="fa fa-graduation-cap"></i>My Grades
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='student-timetable.html'">
+              <i class="fa fa-calendar"></i>My Timetable
+            </button>
+          </li>
+          <li>
+            <button
+              class="active"
+              onclick="window.location.href='student-courses.html'"
+            >
+              <i class="fa fa-book"></i>My Courses
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='student-fees.html'">
+              <i class="fa fa-money-bill"></i>My Fees
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='student-announcements.html'">
+              <i class="fa fa-bullhorn"></i>Announcements
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='student-calendar.html'">
+              <i class="fa fa-calendar-alt"></i>Academic Calendar
+            </button>
+          </li>
+          <li
+            style="
+              margin-top: 20px;
+              border-top: 1px solid rgba(255, 255, 255, 0.1);
+              padding-top: 10px;
+            "
+          >
+            <button onclick="logout()" style="color: #123249">
+              <i class="fa fa-sign-out-alt"></i>Logout
+            </button>
+          </li>
+        </ul>
+      </div>
+      <div class="Dashboard-section">
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+          "
+        >
+          <div class="content-section" style="padding: 25px">
+            <div
+              style="display: flex; align-items: center; margin-bottom: 15px"
+            >
+              <div
+                style="
+                  width: 60px;
+                  height: 60px;
+                  background: #e3f2fd;
+                  border-radius: 12px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  margin-right: 15px;
+                "
+              >
+                <i
+                  class="fa fa-calculator"
+                  style="font-size: 28px; color: #123249"
+                ></i>
+              </div>
+              <div>
+                <h3
+                  style="font-size: 18px; font-weight: 600; margin-bottom: 5px"
+                >
+                  Mathematics
+                </h3>
+                <p style="color: #666; font-size: 14px">Mr. John Doe</p>
+              </div>
+            </div>
+            <div
+              style="
+                border-top: 1px solid #e0e0e0;
+                padding-top: 15px;
+                margin-top: 15px;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Room:</span>
+                <span style="font-weight: 600">Room 101</span>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Current Grade:</span>
+                <span style="font-weight: 600; color: #123249">A</span>
+              </div>
+              <div style="display: flex; justify-content: space-between">
+                <span style="color: #666">Attendance:</span>
+                <span style="font-weight: 600">95%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-section" style="padding: 25px">
+            <div
+              style="display: flex; align-items: center; margin-bottom: 15px"
+            >
+              <div
+                style="
+                  width: 60px;
+                  height: 60px;
+                  background: #fff3e0;
+                  border-radius: 12px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  margin-right: 15px;
+                "
+              >
+                <i
+                  class="fa fa-book-open"
+                  style="font-size: 28px; color: #123249"
+                ></i>
+              </div>
+              <div>
+                <h3
+                  style="font-size: 18px; font-weight: 600; margin-bottom: 5px"
+                >
+                  English
+                </h3>
+                <p style="color: #666; font-size: 14px">Ms. Jane Smith</p>
+              </div>
+            </div>
+            <div
+              style="
+                border-top: 1px solid #e0e0e0;
+                padding-top: 15px;
+                margin-top: 15px;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Room:</span>
+                <span style="font-weight: 600">Room 102</span>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Current Grade:</span>
+                <span style="font-weight: 600; color: #123249">A-</span>
+              </div>
+              <div style="display: flex; justify-content: space-between">
+                <span style="color: #666">Attendance:</span>
+                <span style="font-weight: 600">90%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-section" style="padding: 25px">
+            <div
+              style="display: flex; align-items: center; margin-bottom: 15px"
+            >
+              <div
+                style="
+                  width: 60px;
+                  height: 60px;
+                  background: #e8f5e9;
+                  border-radius: 12px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  margin-right: 15px;
+                "
+              >
+                <i
+                  class="fa fa-flask"
+                  style="font-size: 28px; color: #123249"
+                ></i>
+              </div>
+              <div>
+                <h3
+                  style="font-size: 18px; font-weight: 600; margin-bottom: 5px"
+                >
+                  Science
+                </h3>
+                <p style="color: #666; font-size: 14px">Dr. Robert Brown</p>
+              </div>
+            </div>
+            <div
+              style="
+                border-top: 1px solid #e0e0e0;
+                padding-top: 15px;
+                margin-top: 15px;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Room:</span>
+                <span style="font-weight: 600">Room 103</span>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Current Grade:</span>
+                <span style="font-weight: 600; color: #123249">B+</span>
+              </div>
+              <div style="display: flex; justify-content: space-between">
+                <span style="color: #666">Attendance:</span>
+                <span style="font-weight: 600">88%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-section" style="padding: 25px">
+            <div
+              style="display: flex; align-items: center; margin-bottom: 15px"
+            >
+              <div
+                style="
+                  width: 60px;
+                  height: 60px;
+                  background: #f3e5f5;
+                  border-radius: 12px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  margin-right: 15px;
+                "
+              >
+                <i
+                  class="fa fa-landmark"
+                  style="font-size: 28px; color: #7b1fa2"
+                ></i>
+              </div>
+              <div>
+                <h3
+                  style="font-size: 18px; font-weight: 600; margin-bottom: 5px"
+                >
+                  History
+                </h3>
+                <p style="color: #666; font-size: 14px">Mrs. Sarah Wilson</p>
+              </div>
+            </div>
+            <div
+              style="
+                border-top: 1px solid #e0e0e0;
+                padding-top: 15px;
+                margin-top: 15px;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Room:</span>
+                <span style="font-weight: 600">Room 104</span>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Current Grade:</span>
+                <span style="font-weight: 600; color: #123249">A</span>
+              </div>
+              <div style="display: flex; justify-content: space-between">
+                <span style="color: #666">Attendance:</span>
+                <span style="font-weight: 600">92%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-section" style="padding: 25px">
+            <div
+              style="display: flex; align-items: center; margin-bottom: 15px"
+            >
+              <div
+                style="
+                  width: 60px;
+                  height: 60px;
+                  background: #e1f5fe;
+                  border-radius: 12px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  margin-right: 15px;
+                "
+              >
+                <i
+                  class="fa fa-globe"
+                  style="font-size: 28px; color: #123249"
+                ></i>
+              </div>
+              <div>
+                <h3
+                  style="font-size: 18px; font-weight: 600; margin-bottom: 5px"
+                >
+                  Geography
+                </h3>
+                <p style="color: #666; font-size: 14px">Mr. David Lee</p>
+              </div>
+            </div>
+            <div
+              style="
+                border-top: 1px solid #e0e0e0;
+                padding-top: 15px;
+                margin-top: 15px;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Room:</span>
+                <span style="font-weight: 600">Room 105</span>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Current Grade:</span>
+                <span style="font-weight: 600; color: #123249">A-</span>
+              </div>
+              <div style="display: flex; justify-content: space-between">
+                <span style="color: #666">Attendance:</span>
+                <span style="font-weight: 600">93%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-section" style="padding: 25px">
+            <div
+              style="display: flex; align-items: center; margin-bottom: 15px"
+            >
+              <div
+                style="
+                  width: 60px;
+                  height: 60px;
+                  background: #fce4ec;
+                  border-radius: 12px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  margin-right: 15px;
+                "
+              >
+                <i
+                  class="fa fa-paint-brush"
+                  style="font-size: 28px; color: #123249"
+                ></i>
+              </div>
+              <div>
+                <h3
+                  style="font-size: 18px; font-weight: 600; margin-bottom: 5px"
+                >
+                  Arts
+                </h3>
+                <p style="color: #666; font-size: 14px">Ms. Emily Davis</p>
+              </div>
+            </div>
+            <div
+              style="
+                border-top: 1px solid #e0e0e0;
+                padding-top: 15px;
+                margin-top: 15px;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Room:</span>
+                <span style="font-weight: 600">Room 106</span>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Current Grade:</span>
+                <span style="font-weight: 600; color: #123249">A</span>
+              </div>
+              <div style="display: flex; justify-content: space-between">
+                <span style="color: #666">Attendance:</span>
+                <span style="font-weight: 600">96%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-section" style="padding: 25px">
+            <div
+              style="display: flex; align-items: center; margin-bottom: 15px"
+            >
+              <div
+                style="
+                  width: 60px;
+                  height: 60px;
+                  background: #fff9c4;
+                  border-radius: 12px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  margin-right: 15px;
+                "
+              >
+                <i
+                  class="fa fa-music"
+                  style="font-size: 28px; color: #123249"
+                ></i>
+              </div>
+              <div>
+                <h3
+                  style="font-size: 18px; font-weight: 600; margin-bottom: 5px"
+                >
+                  Music
+                </h3>
+                <p style="color: #666; font-size: 14px">Mr. Michael Johnson</p>
+              </div>
+            </div>
+            <div
+              style="
+                border-top: 1px solid #e0e0e0;
+                padding-top: 15px;
+                margin-top: 15px;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Room:</span>
+                <span style="font-weight: 600">Room 107</span>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 8px;
+                "
+              >
+                <span style="color: #666">Current Grade:</span>
+                <span style="font-weight: 600; color: #123249">A</span>
+              </div>
+              <div style="display: flex; justify-content: space-between">
+                <span style="color: #666">Attendance:</span>
+                <span style="font-weight: 600">98%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="student-auth.js"></script>
+    <script src="common.js"></script>
+    <script>
+      function logout() {
+        if (confirm("Logout?")) {
+          localStorage.removeItem("schoolsys_user");
+          window.location.href = "student-login.html";
+        }
+      }
+    </script>
+  </body>
+</html>

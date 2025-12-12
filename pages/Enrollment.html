@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Management System</title>
+  
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo biz.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo biz.png">
+    <link rel="shortcut icon" href="/assets/images/logo biz.png">
+
+    <link rel="stylesheet" href="/css/Enrollment.css">
+  <link rel="stylesheet" href="/css/common.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans+Georgian:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="header-section">
+    <div class="left-side">
+      <div class="logo-2">
+        <img src="/assets/images/logo biz.png" alt="" />
+      </div>
+
+      <div class="back-button">
+        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+      </div>
+    </div>
+
+    <div class="right-side">
+      <div class="search-bar">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Search" />
+      </div>
+
+      <div class="notification-button">
+        <i class="fa fa-bell"></i>
+      </div>
+
+      <div class="profile-button">
+        <i class="fa fa-user-circle"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="page">
+    <div class="Navigation-section">
+      <div style="
+            width: 200px;
+            display: flex;
+            align-items: center;
+          ">
+          <svg class="BI" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64px" height="64px" viewBox="0 0 64 64" version="1.1"><rect fill="#030712" cx="32" width="64" height="64" cy="32" r="32"/><text x="50%" y="50%" style="color: #FFFFFF; line-height: 1;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;" alignment-baseline="middle" text-anchor="middle" font-size="28" font-weight="400" dy=".1em" dominant-baseline="middle" fill="#FFFFFF">BI</text></svg>
+        <div style="
+            width: 2px; height: 40px;
+            background-color: #e0e0e0; margin: 0 15px
+            "></div>
+
+        <div style="display: block; margin-left: 20px">
+          <div class="active-school" style="color: grey">Active School</div>
+          <div class="school-name" style="color: grey">Bridge International</div>
+        </div>
+      </div>
+
+      <ul style="
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: left;
+          ">
+        <li>
+          <button style="margin-top: 20px" onclick="window.location.href='SSMP.html'">
+            <i class="fa fa-home" aria-hidden="true"></i>Dashboard
+          </button>
+        </li>
+        <li>
+          <button aria-current="page" onclick="window.location.href='attendance.html'">
+            <i class="fa fa-tasks" aria-hidden="true"></i>Attendance
+          </button>
+        </li>
+        <li>
+          <div>Academic Management</div>
+        </li>
+        <li>
+          <button class="active" onclick="window.location.href='Enrollment.html'">
+            <i class="fa fa-graduation-cap" aria-hidden="true"></i>Enrollment
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Students.html'">
+            <i class="fa fa-users" aria-hidden="true" ></i>Students
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='classroom.html'">
+            <i class="fa fa-building" aria-hidden="true"></i>classrooms
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Terminal-Reports.html'">
+            <i class="fa fa-book" aria-hidden="true" ></i>Terminal Reports
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Fees-setup.html'"><i class="fa fa-money-bill" aria-hidden="true"></i>Fees Management</button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Staff-Earnings.html'">
+            <i class='fas fa-money-check-alt'></i>Staff Earnings
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Exam-Timetable.html'">
+            <i class="fa fa-pencil" aria-hidden="true"></i>Exams Timetable
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Announcemets.html'">
+            <i class="fa fa-bullhorn" aria-hidden="true"></i>Announcements
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="sidebar">
+      <!-- your sidebar menu -->
+    </div>
+
+    <div class="main-content">
+      <div class="enrollment-details">
+        <div class="page-header">
+          <h1 class="page-title">Enrollment Management</h1>
+          <div class="actions-bar">
+            <button class="btn btn-primary" onclick="window.location.href='New-enrollment.html'">
+              <i class="fas fa-plus"></i> New Enrollment
+            </button>
+            <button class="btn btn-outline">
+              <i class="fas fa-upload"></i> Bulk Import
+            </button>
+          </div>
+        </div>
+
+        <div class="table-container">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Classroom</th>
+                <th>Term</th>
+                <th>Academic Year</th>
+                <th>Enrollment Date</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Kindergarten A</td>
+                <td>2025/2026, 1st Term</td>
+                <td>2025/2026</td>
+                <td>Sep 1, 2025</td>
+                <td><span class="status-badge status-active">Active</span></td>
+                <td>
+                  <button class="action-btn edit">✏</button>
+                  <button class="action-btn delete">🗑</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Basic 1 A</td>
+                <td>2025/2026, 1st Term</td>
+                <td>2025/2026</td>
+                <td>Sep 1, 2025</td>
+                <td><span class="status-badge status-active">Active</span></td>
+                <td>
+                  <button class="action-btn edit">✏</button>
+                  <button class="action-btn delete">🗑</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Basic 2 A</td>
+                <td>2025/2026, 1st Term</td>
+                <td>2025/2026</td>
+                <td>Sep 1, 2025</td>
+                <td><span class="status-badge status-active">Active</span></td>
+                <td>
+                  <button class="action-btn edit">✏</button>
+                  <button class="action-btn delete">🗑</button>
+                </td>
+              </tr>
+              <tr>
+                <td>JHS 1</td>
+                <td>2025/2026, 1st Term</td>
+                <td>2025/2026</td>
+                <td>Sep 1, 2025</td>
+                <td><span class="status-badge status-active">Active</span></td>
+                <td>
+                  <button class="action-btn edit">✏</button>
+                  <button class="action-btn delete">🗑</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+</body>
+<script src="common.js"></script>
+<script<script src="auth.js"></script><script<script src="admin-auth.js"></script><script src="SSMP.js"></script>
+<script src="enrollment.js"></script>
+
+</html>
+
+
+
+

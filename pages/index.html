@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>School Management System</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo biz.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo biz.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/logo biz.png">
+    <link rel="shortcut icon" href="/assets/images/logo biz.png">
+    <meta name="theme-color" content="#0f2a3b">
+    <link rel="manifest" href="/manifest.json">
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main class="container-login-page">
+
+        <div class="left-panel">
+            <div class="logo"><img src="/assets/images/logo biz.png" alt="logo" width="200"></div>
+            <div class="logo-placeholder">
+                <!-- PLACEHOLDER FOR LOGO -->
+            </div>
+            <section class="login-card">
+                <h1>Sign in</h1>
+                <p class="muted">
+                    Use your staff or admin account to access the dashboard.
+                </p>
+                <form id="loginForm" novalidate>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required autocomplete="email" />
+
+                    <label for="password">Password</label>
+                    <input id="password" name="password" type="password" required autocomplete="current-password" />
+
+                    <div class="form-row">
+                        <label class="checkbox"><input id="remember" type="checkbox" /> Remember me</label>
+                    </div>
+
+                    <div id="loginError" class="form-error" aria-live="polite"></div>
+
+                    <div class="form-actions">
+                        <button class="btn primary" type="submit">Sign in</button>
+                    </div>
+                    
+                    <div style="text-align: center; margin-top: 20px;">
+                        <p style="color: #666; font-size: 14px;">
+                            Student? 
+                            <a href="student-login.html" style="color: #0f2a3b; font-weight: bold;">Sign in to Student Portal</a>
+                        </p>
+                    </div>
+                </form>
+        </div>
+        </section>
+
+        <!-- RIGHT SIDE -->
+        <div class="right-panel">
+            <div class="illustration-placeholder">
+                <img src="/assets/images/default_cover.png" alt="">
+            </div>
+        </div>
+
+    </main>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
+

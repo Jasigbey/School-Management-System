@@ -1,0 +1,776 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f8f9fa;
+}
+
+.header-section {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 60px;
+    width: 100%;
+    background-color: #0f2a3b;
+    background: linear-gradient(135deg, #0f2a3b 0%, #1a365d 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.BI {
+  margin-left: 10px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.active-school {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.school-name {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* LEFT SIDE */
+.left-side {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.logo-2:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: scale(1.05);
+}
+
+.logo-2 img {
+    max-width: 65px;
+    max-height: 44px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    filter: brightness(1.1) contrast(1.1);
+}
+
+.logo-2:hover img {
+    filter: brightness(1.2) contrast(1.2);
+    transform: scale(1.05);
+}
+
+.back-button {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    border-radius: 6px;
+    margin-left: 100px;
+}
+
+.back-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.back-button i {
+    color: white;
+    font-size: 18px;
+    margin: 0;
+}
+
+/* RIGHT SIDE */
+.right-side {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* SEARCH BAR */
+.search-bar {
+    display: flex;
+    align-items: center;
+    background: #0f2a3b;
+    border-radius: 8px;
+    padding: 8px 12px;
+    height: 38px;
+    width: 260px;
+    gap: 8px;
+}
+
+.search-bar i {
+    color: white;
+    margin-right: 8px;
+}
+
+.search-bar input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 14px;
+    width: 100%;
+}
+
+/* ICON BUTTONS */
+.notification-button,
+.profile-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin: 0 25px 0 0;
+}
+
+.notification-button i,
+.profile-button i {
+    color: white;
+    font-size: 22px;
+}
+
+.page {
+    display: flex;
+    min-height: calc(100vh - 60px);
+    height: auto;
+}
+
+.Navigation-section {
+    background-color: #123249;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    bottom: 0;
+    width: 260px;
+    overflow-y: auto;
+}
+
+/* Collapsed nav: slide navigation out and expand content */
+body.nav-collapsed .Navigation-section {
+    transform: translateX(-240px);
+    transition: transform .28s ease;
+}
+
+body.nav-collapsed .page-container {
+    margin-left: 20px;
+    transition: margin-left .28s ease;
+}
+
+/* Smooth transitions */
+.Navigation-section {
+    transition: transform .28s ease;
+}
+
+.page-container {
+    transition: margin-left .28s ease;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul button {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 15px;
+    gap: 10px;
+    background-color: #123249;
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+ul button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+/* Active nav button */
+ul button.active {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: white;
+    font-weight: 700;
+    padding-left: 18px;
+    position: relative;
+}
+
+ul button.active::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 6px;
+    bottom: 6px;
+    width: 4px;
+    background: #2563eb;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+i {
+    cursor: pointer;
+}
+
+/* Sidebar width */
+.sidebar {
+    width: 250px;
+    position: fixed;
+}
+
+/* Main content container */
+.main-content {
+    margin-left: 250px;
+    padding: 80px 30px 30px;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    transition: margin 0.3s ease;
+}
+
+/* PAGE TITLE */
+.page-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #0f2a3b;
+}
+
+.page-header h2 {
+    font-size: 28px;
+    color: #0f2a3b;
+    font-weight: 700;
+}
+
+/* TABLE CONTAINER */
+.table-container {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    margin-top: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* CLEAN TABLE STYLE */
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 14px;
+    table-layout: fixed;
+}
+
+.table thead {
+    background-color: #f9fafb;
+}
+
+.table th {
+    padding: 16px;
+    color: #333;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.table td {
+    padding: 16px;
+    color: #1f2937;
+    vertical-align: middle;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+/* TABLE ROWS */
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+/* STATUS BADGES */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.status-active {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.status-pending {
+    background-color: #fef9c3;
+    color: #854d0e;
+}
+
+.status-inactive {
+    background-color: #f3f4f6;
+    color: #4b5563;
+}
+
+/* ACTION BUTTONS */
+.actions-bar {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-transform: none;
+    letter-spacing: 0.3px;
+    gap: 8px;
+    height: 42px;
+    border: 1px solid transparent;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.btn i {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-primary {
+    background-color:#0c2e52;
+    color: white;
+    border: none;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.btn-primary:hover {
+    background-color: #0a2438;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.btn-outline {
+    background-color: white;
+    color: #374151;
+    border: 1px solid #d1d5db;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.btn-outline:hover {
+    background-color: #f9fafb;
+    border-color: #9ca3af;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Table action buttons */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.action-btn {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+    background: white;
+    color: #6b7280;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+    background-color: #f9fafb;
+    color: #1f2937;
+    border-color: #d1d5db;
+}
+
+.action-btn.edit {
+    color: #2563eb;
+}
+
+.action-btn.edit:hover {
+    background-color: #dbeafe;
+}
+
+.action-btn.delete {
+    color: #dc2626;
+}
+
+.action-btn.delete:hover {
+    background-color: #fee2e2;
+}
+
+.enrollment-details {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.Class-Update-Table {
+    width: 100%;
+    border: 1px solid gainsboro;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 10px;
+    border-bottom: 1px solid;
+    overflow: hidden;
+    padding: 3px;
+}
+
+.Class-Update-Table th,
+.Class-Update-Table td {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid gainsboro;
+}
+
+.Class-Update-Table tr:hover {
+    background-color: rgb(250, 250, 250);
+}
+
+.student-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 14px;
+    background-color: rgb(218, 236, 218);
+    color: green;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.action-button {
+    display: flex;
+    gap: 10px;
+}
+
+.edit-button,
+.delete-button {
+    height: 30px;
+    width: 70px;
+    border-radius: 10px;
+    border: none;
+    color: black;
+    cursor: pointer;
+    font-size: 14px;
+    background-color: rgba(235, 220, 220);
+}
+
+.edit-button:hover {
+    background-color: rgba(200, 180, 180);
+}
+
+.delete-button:hover {
+    background-color: rgba(255, 150, 150);
+}
+
+.enrollment-details input[type="text"] {
+    height: 30px;
+    width: 250px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding-left: 10px;
+    outline: none;
+    margin-left: 0;
+}
+
+/* RESPONSIVE ADJUSTMENTS */
+@media (max-width: 992px) {
+    .main-content {
+        margin-left: 0;
+        padding: 60px 15px 15px;
+    }
+
+    .enrollment-details {
+        margin: 0 10px;
+        width: auto;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .table th,
+    .table td {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .actions-bar {
+        margin-top: 15px;
+        width: 100%;
+    }
+}
+
+/* Enrollment Modal Styles */
+.enrollment-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+}
+
+.enrollment-modal-content {
+    background: white;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.enrollment-modal-header {
+    padding: 20px;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.enrollment-modal-header h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #0f2a3b;
+    font-weight: 700;
+}
+
+.enrollment-modal-close {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #666;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.enrollment-modal-close:hover {
+    color: #333;
+}
+
+.enrollment-modal-body {
+    padding: 20px;
+}
+
+.enrollment-modal-footer {
+    padding: 20px;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.enrollment-modal-close-btn {
+    background: white;
+    border: 1px solid #e0e0e0;
+    color: #333;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.enrollment-modal-close-btn:hover {
+    background: #f8f9fa;
+    border-color: #0c2e52;
+}
+
+/* Import Styles */
+.import-instructions {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.import-instructions p {
+    margin: 0 0 10px 0;
+    font-weight: 600;
+    color: #333;
+}
+
+.import-instructions ol {
+    margin: 10px 0 0 20px;
+    padding: 0;
+}
+
+.import-instructions li {
+    margin-bottom: 5px;
+    color: #666;
+}
+
+.import-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.file-upload-area {
+    border: 2px dashed #d1d5db;
+    border-radius: 8px;
+    padding: 40px 20px;
+    text-align: center;
+    background: #fafafa;
+    transition: all 0.2s ease;
+}
+
+.file-upload-area:hover {
+    border-color: #0c2e52;
+    background: #f0f0f0;
+}
+
+.file-upload-area p {
+    margin: 10px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.file-label {
+    cursor: pointer;
+    display: inline-block;
+}
+
+.file-info {
+    font-size: 12px;
+    color: #999;
+    margin-top: 10px;
+}
+
+.file-preview-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.file-preview-item span {
+    color: #333;
+    font-size: 14px;
+}
+
+.remove-file {
+    background: none;
+    border: none;
+    color: #dc2626;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+}
+
+.remove-file:hover {
+    background: #fee2e2;
+}
+
+/* Notification Styles */
+.enrollment-notification {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #0f2a3b;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 3000;
+    font-size: 14px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+}
+
+.enrollment-notification.show {
+    opacity: 1;
+    transform: translateY(0);
+}

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Management System</title>
+  
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo biz.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo biz.png">
+    <link rel="shortcut icon" href="/assets/images/logo biz.png">
+
+    <link rel="stylesheet" href="/css/New-enrollment.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="header-section">
+    <div class="left-side">
+      <div class="logo-2">
+        <img src="/assets/images/logo biz.png" alt="" />
+      </div>
+
+      <div class="back-button">
+        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+      </div>
+    </div>
+
+    <div class="right-side">
+      <div class="search-bar">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Search" />
+      </div>
+
+      <div class="notification-button">
+        <i class="fa fa-bell"></i>
+      </div>
+
+      <div class="profile-button">
+        <i class="fa fa-user-circle"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="page">
+    <div class="Navigation-section">
+      <div style="
+            width: 200px;
+            display: flex;
+            align-items: center;
+          ">
+          <svg class="BI" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64px" height="64px" viewBox="0 0 64 64" version="1.1"><rect fill="#030712" cx="32" width="64" height="64" cy="32" r="32"/><text x="50%" y="50%" style="color: #FFFFFF; line-height: 1;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;" alignment-baseline="middle" text-anchor="middle" font-size="28" font-weight="400" dy=".1em" dominant-baseline="middle" fill="#FFFFFF">BI</text></svg>
+        <div style="
+            width: 2px; height: 40px;
+            background-color: #e0e0e0; margin: 0 15px
+            "></div>
+
+        <div style="display: block; margin-left: 20px">
+          <div class="active-school" style="color: grey">Active School</div>
+          <div class="school-name" style="color: grey">Bridge International</div>
+        </div>
+      </div>
+
+      <ul style="
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: left;
+          ">
+        <li>
+          <button style="margin-top: 20px" onclick="window.location.href='SSMP.html'">
+            <i class="fa fa-home" aria-hidden="true" style="margin-right: 10px"></i>Dashboard
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='attendance.html'" aria-current="page">
+            <i class="fa fa-tasks" aria-hidden="true" style="margin-right: 10px"></i>Attendance
+          </button>
+        </li>
+        <li>
+          <div>Academic Management</div>
+        </li>
+        <li>
+          <button onclick="window.location.href='Enrollment.html'" class="active">
+            <i class="fa fa-graduation-cap" aria-hidden="true" style="margin-right: 10px"></i>Enrollment
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Students.html'">
+            <i class="fa fa-users" aria-hidden="true" style="margin-right: 10px"></i>Students
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='classroom.html'">
+            <i class="fa fa-building" aria-hidden="true" style="margin-right: 10px"></i>classrooms
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Terminal-Reports.html'">
+            <i class="fa fa-book" aria-hidden="true" style="margin-right: 10px"></i>Terminal Reports
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Terminal-Reports.html'">
+            <i class="fa fa-book" aria-hidden="true" style="margin-right: 10px"></i>Staff Earnings
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Terminal-Reports.html'">
+            <i class="fa fa-book" aria-hidden="true" style="margin-right: 10px"></i>Exams
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="Dashboard-section">
+      <div class="link">
+        Enrollments > Create
+      </div>
+
+      <h2 class="title">Create Enrollment</h2>
+
+      <form class="form-grid" id="enrollment-form">
+
+        <div class="form-group">
+          <label>Student <span>*</span></label>
+          <input type="text" id="student" placeholder="Search Student/Class">
+        </div>
+
+        <div class="form-group">
+          <label>Term <span>*</span></label>
+          <select id="term">
+            <option value="2025/2026, 1st Term">2025/2026, 1st Term</option>
+            <option value="2025/2026, 2nd Term">2025/2026, 2nd Term</option>
+            <option value="2025/2026, 3rd Term">2025/2026, 3rd Term</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Level</label>
+          <select id="level">
+            <option value="">Select Level</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Classroom <span>*</span></label>
+          <select id="classroom">
+            <option value="">Select an option</option>
+            <option value="Kindergarten A">Kindergarten A</option>
+            <option value="Basic 1">Basic 1</option>
+            <option value="Basic 1 A">Basic 1 A</option>
+            <option value="Basic 1 B">Basic 1 B</option>
+            <option value="Basic 2">Basic 2</option>
+            <option value="Basic 2 A">Basic 2 A</option>
+            <option value="Basic 2 B">Basic 2 B</option>
+            <option value="Basic 3 A">Basic 3 A</option>
+            <option value="JHS 1">JHS 1</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Enrollment date <span>*</span></label>
+          <input type="date" id="enrollmentDate">
+        </div>
+
+        <div class="form-group">
+          <label>Status <span>*</span></label>
+          <select id="status">
+            <option value="Active">Active</option>
+            <option value="Withdrawn">Withdrawn</option>
+            <option value="Suspended">Suspended</option>
+            <option value="Graduated">Graduated</option>
+          </select>
+        </div>
+
+        <div class="form-group full">
+          <label>Notes</label>
+          <textarea id="notes" placeholder="Write notes here..."></textarea>
+        </div>
+
+      </form>
+
+      <div class="button-row">
+        <button class="btn primary" id="createBtn" type="button">Create</button>
+        <button class="btn secondary" id="createAnotherBtn" type="button">Create & create another</button>
+        <button class="btn cancel" type="button" onclick="window.location.href='Enrollment.html'">Cancel</button>
+      </div>
+    </div>
+  </div>
+  </div>
+  </div>
+
+
+  </div>
+  </div>
+  <script src="common.js"></script>
+  <script<script src="auth.js"></script><script<script src="admin-auth.js"></script><script>
+    // Function to get URL parameters
+    function getUrlParameter(name) {
+      name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');
+      const regex = new RegExp('[\\?&]' + name + '=([^&#]*)');
+      const results = regex.exec(location.search);
+      return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
+    }
+
+    // Check if in edit mode
+    const isEditMode = getUrlParameter('mode') === 'edit';
+
+    // Update title if editing
+    if (isEditMode) {
+      document.querySelector('.link').textContent = 'Enrollments > Edit';
+      document.querySelector('.title').textContent = 'Edit Enrollment';
+      document.getElementById('createBtn').textContent = 'Update';
+      document.getElementById('createAnotherBtn').textContent = 'Update & create another';
+    }
+
+    // Pre-fill form if editing
+    document.addEventListener('DOMContentLoaded', () => {
+      if (isEditMode) {
+        const classroom = getUrlParameter('classroom');
+        const term = getUrlParameter('term');
+        const academicYear = getUrlParameter('academicYear');
+        const enrollmentDate = getUrlParameter('enrollmentDate');
+        const status = getUrlParameter('status');
+
+        if (classroom) {
+          const classroomSelect = document.getElementById('classroom');
+          let found = false;
+          Array.from(classroomSelect.options).forEach(option => {
+            if (option.value === classroom || option.textContent.trim() === classroom) {
+              classroomSelect.value = option.value;
+              found = true;
+            }
+          });
+          if (!found) {
+            Array.from(classroomSelect.options).forEach(option => {
+              const optionText = option.textContent.trim().toLowerCase();
+              const classroomLower = classroom.toLowerCase();
+              if (optionText.includes(classroomLower) || classroomLower.includes(optionText.split(' ')[0])) {
+                classroomSelect.value = option.value;
+              }
+            });
+          }
+        }
+
+        if (term) {
+          const termSelect = document.getElementById('term');
+          Array.from(termSelect.options).forEach(option => {
+            if (option.value === term || option.textContent.trim() === term) {
+              termSelect.value = option.value;
+            }
+          });
+        }
+
+        if (enrollmentDate) {
+          document.getElementById('enrollmentDate').value = enrollmentDate;
+        }
+
+        if (status) {
+          document.getElementById('status').value = status;
+        }
+      }
+
+      // Create button
+      document.getElementById('createBtn').addEventListener('click', (e) => {
+        e.preventDefault();
+        if (isEditMode) {
+          updateEnrollment();
+        } else {
+          createEnrollment();
+        }
+      });
+
+      // Create another button
+      document.getElementById('createAnotherBtn').addEventListener('click', (e) => {
+        e.preventDefault();
+        if (isEditMode) {
+          updateEnrollment(true);
+        } else {
+          createEnrollment(true);
+        }
+      });
+    });
+
+    // Create enrollment
+    function createEnrollment(createAnother = false) {
+      const student = document.getElementById('student').value;
+      const term = document.getElementById('term').value;
+      const classroom = document.getElementById('classroom').value;
+      const enrollmentDate = document.getElementById('enrollmentDate').value;
+      const status = document.getElementById('status').value;
+      const notes = document.getElementById('notes').value;
+
+      // Validation
+      if (!student || !term || !classroom || classroom === 'Select an option' || !enrollmentDate || !status) {
+        alert('Please fill in all required fields');
+        return;
+      }
+
+      // Extract academic year from term (e.g., "2025/2026, 1st Term" -> "2025/2026")
+      const academicYear = term.split(',')[0].trim();
+
+      const enrollmentData = {
+        student: student,
+        classroom: classroom,
+        term: term,
+        academicYear: academicYear,
+        enrollmentDate: enrollmentDate,
+        status: status,
+        notes: notes
+      };
+
+      localStorage.setItem('newEnrollment', JSON.stringify(enrollmentData));
+
+      if (createAnother) {
+        alert('Enrollment created successfully!');
+        // Reset form
+        document.getElementById('enrollment-form').reset();
+        // Keep form open for another entry
+      } else {
+        alert('Enrollment created successfully!');
+        window.location.href = 'Enrollment.html';
+      }
+    }
+
+    // Update enrollment
+    function updateEnrollment(createAnother = false) {
+      const student = document.getElementById('student').value;
+      const term = document.getElementById('term').value;
+      const classroom = document.getElementById('classroom').value;
+      const enrollmentDate = document.getElementById('enrollmentDate').value;
+      const status = document.getElementById('status').value;
+      const notes = document.getElementById('notes').value;
+
+      // Validation
+      if (!student || !term || !classroom || classroom === 'Select an option' || !enrollmentDate || !status) {
+        alert('Please fill in all required fields');
+        return;
+      }
+
+      // Extract academic year from term
+      const academicYear = term.split(',')[0].trim();
+
+      // Get stored enrollment data
+      const storedData = localStorage.getItem('editingEnrollment');
+      let enrollmentData = storedData ? JSON.parse(storedData) : {};
+
+      enrollmentData.student = student;
+      enrollmentData.classroom = classroom;
+      enrollmentData.term = term;
+      enrollmentData.academicYear = academicYear;
+      enrollmentData.enrollmentDate = enrollmentDate;
+      enrollmentData.status = status;
+      enrollmentData.notes = notes;
+
+      localStorage.setItem('updatedEnrollment', JSON.stringify(enrollmentData));
+      localStorage.setItem('enrollmentUpdated', 'true');
+
+      if (createAnother) {
+        alert('Enrollment updated successfully!');
+        localStorage.removeItem('editingEnrollment');
+        window.location.href = 'New-enrollment.html';
+      } else {
+        alert('Enrollment updated successfully!');
+        window.location.href = 'Enrollment.html';
+      }
+    }
+  </script>
+  <script src="common.js"></script>
+</body>
+
+</html>
+
+
+
+
