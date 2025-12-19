@@ -203,18 +203,18 @@
 
 /* Search highlight */
 .search-highlight {
-    background-color: #fff3cd !important;
+    background-color: rgba(204, 211, 226, 0.18) !important;
     transition: background-color 0.3s;
 }
 
 mark.ssmp-highlight {
-    background-color: #ffeb3b;
+    background-color: rgba(37, 99, 235, 0.18);
     padding: 2px 4px;
     border-radius: 3px;
 }
 
 mark.ssmp-highlight.current {
-    background-color: #ff9800;
+    background-color:rgba(37, 99, 235, 0.18);
     color: white;
 }
 
@@ -266,9 +266,15 @@ mark.ssmp-highlight.current {
 
 /* Navigation collapse functionality - Applied globally */
 /* When navigation is collapsed, slide it completely to the left (off-screen) */
+/* Note: Dashboard.html overrides this to show icon-only mode */
 body.nav-collapsed .Navigation-section {
     transform: translateX(-100%);
     transition: transform 0.3s ease-in-out;
+}
+
+/* Dashboard page uses icon-only collapse instead of hiding completely */
+body.nav-collapsed .Navigation-section:not([data-dashboard-nav]) {
+    transform: translateX(-100%);
 }
 
 /* Ensure smooth transitions for navigation */
@@ -291,7 +297,7 @@ body.nav-collapsed .page-container {
 
 /* For pages that use direct divs within .page */
 body.nav-collapsed .page > div:not(.Navigation-section) {
-    margin-left: 20px !important;
+    margin-left: 60px !important;
     transition: margin-left 0.3s ease-in-out;
 }
 

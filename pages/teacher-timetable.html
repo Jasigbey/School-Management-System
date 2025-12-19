@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Timetable - Teacher Portal</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo biz.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo biz.png">
+    <link rel="shortcut icon" href="/assets/images/logo biz.png">
+
+    <link rel="stylesheet" href="/css/teacher-portal.css" />
+    <link rel="stylesheet" href="/css/common.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body>
+    <div class="header-section">
+      <div class="left-side">
+        <div class="logo-2"><img src="/assets/images/logo biz.png" alt="" /></div>
+        <div class="back-button"><i class="fa fa-chevron-left"></i></div>
+      </div>
+      <div class="right-side">
+        <div class="search-bar"><i class="fa fa-search"></i><input type="text" placeholder="Search..." /></div>
+        <div class="notification-button"><i class="fa fa-bell"></i></div>
+        <div class="profile-button"><i class="fa fa-user-circle"></i></div>
+      </div>
+    </div>
+    <div class="page">
+      <div class="Navigation-section">
+        <div style="width: 200px; display: flex; align-items: center;">
+          <svg class="BI" width="64px" height="64px" viewBox="0 0 64 64"><rect fill="#030712" cx="32" width="64" height="64" cy="32" r="32"/><text x="50%" y="50%" style="color: #FFFFFF; font-size: 28;" alignment-baseline="middle" text-anchor="middle" fill="#FFFFFF">BI</text></svg>
+          <div style="width: 2px; height: 40px; background-color: #e0e0e0; margin: 0 15px"></div>
+          <div style="display: block; margin-left: 20px">
+            <div class="active-school" style="color: grey">Teacher Portal</div>
+            <div class="school-name" style="color: grey">Bridge International</div>
+          </div>
+        </div>
+        <ul style="display: flex; flex-direction: column; gap: 10px; text-align: left;">
+          <li><button style="margin-top: 20px" onclick="window.location.href='teacher-dashboard.html'"><i class="fa fa-home"></i>Dashboard</button></li>
+          <li><button onclick="window.location.href='teacher-profile.html'"><i class="fa fa-user"></i>My Profile</button></li>
+          <li><button onclick="window.location.href='teacher-classes.html'"><i class="fa fa-chalkboard-teacher"></i>My Classes</button></li>
+          <li><button onclick="window.location.href='teacher-students.html'"><i class="fa fa-users"></i>My Students</button></li>
+          <li><button onclick="window.location.href='teacher-attendance.html'"><i class="fa fa-check-circle"></i>Attendance</button></li>
+          <li><button onclick="window.location.href='teacher-grading.html'"><i class="fa fa-graduation-cap"></i>Grading</button></li>
+          <li><button class="active" onclick="window.location.href='teacher-timetable.html'"><i class="fa fa-calendar"></i>My Timetable</button></li>
+          <li><button onclick="window.location.href='teacher-announcements.html'"><i class="fa fa-bullhorn"></i>Announcements</button></li>
+          <li style="margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;"><button onclick="logout()" style="color: #ff6b6b;"><i class="fa fa-sign-out-alt"></i>Logout</button></li>
+        </ul>
+        
+        <div style="
+          margin-top: auto;
+          padding-top: 20px;
+          border-top: 1px solid rgba(255,255,255,0.1);
+          text-align: center;
+          font-size: 11px;
+          color: rgba(255,255,255,0.7);
+          line-height: 1.6;
+        ">
+          <div style="margin-bottom: 5px;">© 2025 School Management System</div>
+          <div style="font-size: 10px; color: rgba(255,255,255,0.6);">
+            Developed by: Benjamin Kataboh, Kluivert Oppong, Jude Asigbey
+          </div>
+        </div>
+      </div>
+      <div class="Dashboard-section">
+        <div class="content-section">
+          <h2><i class="fa fa-calendar" style="margin-right: 10px;"></i>My Teaching Timetable</h2>
+          <div style="overflow-x: auto; margin-top: 20px;">
+            <table style="min-width: 800px;">
+              <thead>
+                <tr>
+                  <th>Time</th>
+                  <th>Monday</th>
+                  <th>Tuesday</th>
+                  <th>Wednesday</th>
+                  <th>Thursday</th>
+                  <th>Friday</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="font-weight: 600;">8:00 - 8:40</td>
+                  <td><div style="background: #F4F8FF; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #3b82f6;"><strong>Mathematics</strong><br><small>Basic 5A<br>Room 101</small></div></td>
+                  <td><div style="background: #fff7ed; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #F97316"><strong>English</strong><br><small>Basic 5B<br>Room 102</small></div></td>
+                  <td><div style="background: #F4F8FF; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #3b82f6;"><strong>Mathematics</strong><br><small>Basic 5A<br>Room 101</small></div></td>
+                  <td><div style="background: #F0FDF4; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #22c55e;"><strong>Science</strong><br><small>Basic 6A<br>Lab 1</small></div></td>
+                  <td><div style="background: #F4F8FF; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #3b82f6;"><strong>Mathematics</strong><br><small>Basic 5A<br>Room 101</small></div></td>
+                </tr>
+                <tr>
+                  <td style="font-weight: 600;">8:45 - 9:25</td>
+                  <td><div style="background: #fff7ed; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #F97316"><strong>English</strong><br><small>Basic 5B<br>Room 102</small></div></td>
+                  <td><div style="background: #F4F8FF; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #3b82f6;"><strong>Mathematics</strong><br><small>Basic 6B<br>Room 104</small></div></td>
+                  <td><div style="background: #F0FDF4; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #22c55e;"><strong>Science</strong><br><small>Basic 6A<br>Lab 1</small></div></td>
+                  <td><div style="background: #F4F8FF; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #3b82f6;"><strong>Mathematics</strong><br><small>Basic 6B<br>Room 104</small></div></td>
+                  <td><div style="background: #faf5ff; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #8b5cf6;"><strong>History</strong><br><small>Basic 5A<br>Room 103</small></div></td>
+                </tr>
+                <tr style="background: #f8f9fa;">
+                  <td colspan="6" style="text-align: center; padding: 10px; font-weight: 600;">BREAK (9:25 - 9:45)</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: 600;">9:45 - 10:25</td>
+                  <td><div style="background: #F0FDF4; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #22c55e;"><strong>Science</strong><br><small>Basic 6A<br>Lab 1</small></div></td>
+                  <td><div style="background: #faf5ff; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #8b5cf6;"><strong>History</strong><br><small>Basic 5A<br>Room 103</small></div></td>
+                  <td><div style="background: #fff7ed; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #F97316"><strong>English</strong><br><small>Basic 5B<br>Room 102</small></div></td>
+                  <td><div style="background: #F4F8FF; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #3b82f6;"><strong>Mathematics</strong><br><small>Basic 5A<br>Room 101</small></div></td>
+                  <td><div style="background: #F0FDF4; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #22c55e;"><strong>Science</strong><br><small>Basic 6A<br>Lab 1</small></div></td>
+                </tr>
+                <tr>
+                  <td style="font-weight: 600;">10:30 - 11:10</td>
+                  <td><div style="background: #faf5ff; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #8b5cf6;"><strong>History</strong><br><small>Basic 5A<br>Room 103</small></div></td>
+                  <td><div style="background: #F0FDF4; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #22c55e;"><strong>Science</strong><br><small>Basic 6A<br>Lab 1</small></div></td>
+                  <td><div style="background: #faf5ff; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #8b5cf6;"><strong>History</strong><br><small>Basic 5A<br>Room 103</small></div></td>
+                  <td><div style="background: #fff7ed; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #F97316"><strong>English</strong><br><small>Basic 5B<br>Room 102</small></div></td>
+                  <td><div style="background: #F4F8FF; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #3b82f6;"><strong>Mathematics</strong><br><small>Basic 6B<br>Room 104</small></div></td>
+                </tr>
+                <tr>
+                  <td style="font-weight: 600;">2:00 - 2:40</td>
+                  <td><div style="background: #F4F8FF; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #3b82f6;"><strong>Mathematics</strong><br><small>Basic 6B<br>Room 104</small></div></td>
+                  <td></td>
+                  <td><div style="background: #F0FDF4; padding: 10px; border-radius: 5px;box-shadow:0 2px 9px #22c55e;"><strong>Science</strong><br><small>Basic 6A<br>Lab 1</small></div></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="teacher-auth.js"></script>
+    <script src="common.js"></script>
+    <script src="teacher-timetable.js"></script>
+  </body>
+</html>
+

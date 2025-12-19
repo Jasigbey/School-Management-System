@@ -110,8 +110,27 @@
               <li><button onclick="window.location.href='Exam-Timetable.html'"><i class="fa fa-pencil" aria-hidden="true"></i>Exams Timetable</button></li>
 
               <li><button onclick="window.location.href='Announcemets.html'"><i class="fa fa-bullhorn" aria-hidden="true"></i>Announcements</button></li>
-
+        <li style="margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;">
+          <button onclick="logout()" style="color: #ff6b6b;">
+            <i class="fa fa-sign-out-alt" aria-hidden="true"></i>Logout
+          </button>
+        </li>
       </ul>
+      
+      <div style="
+        margin-top: auto;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        text-align: center;
+        font-size: 11px;
+        color: rgba(255,255,255,0.7);
+        line-height: 1.6;
+      ">
+        <div style="margin-bottom: 5px;">© 2025 School Management System</div>
+        <div style="font-size: 10px; color: rgba(255,255,255,0.6);">
+          Developed by: Benjamin Kataboh, Kluivert Oppong, Jude Asigbey
+        </div>
+      </div>
     </div>
 
     <div class="Dashboard-section">
@@ -154,177 +173,8 @@
               </tr>
             </thead>
         
-            <tbody>
-              <tr>
-                <td>
-                  <div class="avatar">
-                    <img src="/assets/images/default-avatar.png" alt="Student Avatar" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHZpZXdCb3g9IjAgMCA0NSA0NSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjIyLjUiIHI9IjIyLjUiIGZpbGw9IiNFRUVFRUUiLz4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjE3IiByPSI3IiBmaWxsPSIjQzRDNEM0Ii8+CjxwYXRoIGQ9Ik0xNCAyNGMtMS41IDAtMi44IDEuMi0yLjggMi44djQuNWMwIDIuMiAxLjggNCA0IDRoOC4yYzIuMiAwIDQgMS44IDQgNFYyNmMwLTEuNi0xLjItMi44LTIuOC0yLjh6IiBmaWxsPSIjQzRDNEM0Ii8+Cjwvc3ZnPg=='">
-                  </div>
-                </td>
-                <td>
-                  <span class="name">Student Name</span><br>
-                  <span class="id">25126358</span>
-                </td>
-                <td>
-                  Basic 1 A <br>
-                  <span class="sub-text">Basic 1</span>
-                </td>
-                <td>18 years</td>
-                <td><span class="status active">● Active</span></td>
-                <td><button class="actions-btn">Actions</button></td>
-              </tr>
-
-              <tr>
-                <td>
-                  <div class="avatar">
-                    <img src="/assets/images/default-avatar.png" alt="Student Avatar" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHZpZXdCb3g9IjAgMCA0NSA0NSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjIyLjUiIHI9IjIyLjUiIGZpbGw9IiNFRUVFRUUiLz4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjE3IiByPSI3IiBmaWxsPSIjQzRDNEM0Ii8+CjxwYXRoIGQ9Ik0xNCAyNGMtMS41IDAtMi44IDEuMi0yLjggMi44djQuNWMwIDIuMiAxLjggNCA0IDRoOC4yYzIuMiAwIDQgMS44IDQgNFYyNmMwLTEuNi0xLjItMi44LTIuOC0yLjh6IiBmaWxsPSIjQzRDNEM0Ii8+Cjwvc3ZnPg=='">
-                  </div>
-                </td>
-                <td>
-                  <span class="name">Student Name</span><br>
-                  <span class="id">25126358</span>
-                </td>
-                <td>
-                  Basic 1 A <br>
-                  <span class="sub-text">Basic 1</span>
-                </td>
-                <td>18 years</td>
-                <td><span class="status active">● Active</span></td>
-                <td><button class="actions-btn">Actions</button></td>
-              </tr>
-
-              <tr>
-                <td>
-                  <div class="avatar">
-                    <img src="/assets/images/default-avatar.png" alt="Student Avatar" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHZpZXdCb3g9IjAgMCA0NSA0NSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjIyLjUiIHI9IjIyLjUiIGZpbGw9IiNFRUVFRUUiLz4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjE3IiByPSI3IiBmaWxsPSIjQzRDNEM0Ii8+CjxwYXRoIGQ9Ik0xNCAyNGMtMS41IDAtMi44IDEuMi0yLjggMi44djQuNWMwIDIuMiAxLjggNCA0IDRoOC4yYzIuMiAwIDQgMS44IDQgNFYyNmMwLTEuNi0xLjItMi44LTIuOC0yLjh6IiBmaWxsPSIjQzRDNEM0Ii8+Cjwvc3ZnPg=='">
-                  </div>
-                </td>
-                <td>
-                  <span class="name">Student Name</span><br>
-                  <span class="id">25126358</span>
-                </td>
-                <td>
-                  Basic 1 A <br>
-                  <span class="sub-text">Basic 1</span>
-                </td>
-                <td>18 years</td>
-                <td><span class="status active">● Active</span></td>
-                <td><button class="actions-btn">Actions</button></td>
-              </tr>
-
-              <tr>
-                <td>
-                  <div class="avatar">
-                    <img src="/assets/images/default-avatar.png" alt="Student Avatar" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHZpZXdCb3g9IjAgMCA0NSA0NSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjIyLjUiIHI9IjIyLjUiIGZpbGw9IiNFRUVFRUUiLz4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjE3IiByPSI3IiBmaWxsPSIjQzRDNEM0Ii8+CjxwYXRoIGQ9Ik0xNCAyNGMtMS41IDAtMi44IDEuMi0yLjggMi44djQuNWMwIDIuMiAxLjggNCA0IDRoOC4yYzIuMiAwIDQgMS44IDQgNFYyNmMwLTEuNi0xLjItMi44LTIuOC0yLjh6IiBmaWxsPSIjQzRDNEM0Ii8+Cjwvc3ZnPg=='">
-                  </div>
-                </td>
-                <td>
-                  <span class="name">Student Name</span><br>
-                  <span class="id">25126358</span>
-                </td>
-                <td>
-                  Basic 1 A <br>
-                  <span class="sub-text">Basic 1</span>
-                </td>
-                <td>18 years</td>
-                <td><span class="status active">● Active</span></td>
-                <td><button class="actions-btn">Actions</button></td>
-              </tr>
-
-              <tr>
-                <td>
-                  <div class="avatar">
-                    <img src="/assets/images/default-avatar.png" alt="Student Avatar" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHZpZXdCb3g9IjAgMCA0NSA0NSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjIyLjUiIHI9IjIyLjUiIGZpbGw9IiNFRUVFRUUiLz4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjE3IiByPSI3IiBmaWxsPSIjQzRDNEM0Ii8+CjxwYXRoIGQ9Ik0xNCAyNGMtMS41IDAtMi44IDEuMi0yLjggMi44djQuNWMwIDIuMiAxLjggNCA0IDRoOC4yYzIuMiAwIDQgMS44IDQgNFYyNmMwLTEuNi0xLjItMi44LTIuOC0yLjh6IiBmaWxsPSIjQzRDNEM0Ii8+Cjwvc3ZnPg=='">
-                  </div>
-                </td>
-                <td>
-                  <span class="name">Student Name</span><br>
-                  <span class="id">25126358</span>
-                </td>
-                <td>
-                  Basic 1 A <br>
-                  <span class="sub-text">Basic 1</span>
-                </td>
-                <td>18 years</td>
-                <td><span class="status active">● Active</span></td>
-                <td><button class="actions-btn">Actions</button></td>
-              </tr>
-
-              <tr>
-                <td>
-                  <div class="avatar">
-                    <img src="/assets/images/default-avatar.png" alt="Student Avatar" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHZpZXdCb3g9IjAgMCA0NSA0NSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjIyLjUiIHI9IjIyLjUiIGZpbGw9IiNFRUVFRUUiLz4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjE3IiByPSI3IiBmaWxsPSIjQzRDNEM0Ii8+CjxwYXRoIGQ9Ik0xNCAyNGMtMS41IDAtMi44IDEuMi0yLjggMi44djQuNWMwIDIuMiAxLjggNCA0IDRoOC4yYzIuMiAwIDQgMS44IDQgNFYyNmMwLTEuNi0xLjItMi44LTIuOC0yLjh6IiBmaWxsPSIjQzRDNEM0Ii8+Cjwvc3ZnPg=='">
-                  </div>
-                </td>
-                <td>
-                  <span class="name">Student Name</span><br>
-                  <span class="id">25126358</span>
-                </td>
-                <td>
-                  Basic 1 A <br>
-                  <span class="sub-text">Basic 1</span>
-                </td>
-                <td>18 years</td>
-                <td><span class="status active">● Active</span></td>
-                <td><button class="actions-btn">Actions</button></td>
-              </tr>
-
-              <tr>
-                <td>
-                  <div class="avatar">
-                    <img src="/assets/images/default-avatar.png" alt="Student Avatar" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHZpZXdCb3g9IjAgMCA0NSA0NSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjIyLjUiIHI9IjIyLjUiIGZpbGw9IiNFRUVFRUUiLz4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjE3IiByPSI3IiBmaWxsPSIjQzRDNEM0Ii8+CjxwYXRoIGQ9Ik0xNCAyNGMtMS41IDAtMi44IDEuMi0yLjggMi44djQuNWMwIDIuMiAxLjggNCA0IDRoOC4yYzIuMiAwIDQgMS44IDQgNFYyNmMwLTEuNi0xLjItMi44LTIuOC0yLjh6IiBmaWxsPSIjQzRDNEM0Ii8+Cjwvc3ZnPg=='">
-                  </div>
-                </td>
-                <td>
-                  <span class="name">Student Name</span><br>
-                  <span class="id">25126358</span>
-                </td>
-                <td>
-                  Basic 1 A <br>
-                  <span class="sub-text">Basic 1</span>
-                </td>
-                <td>18 years</td>
-                <td><span class="status active">● Active</span></td>
-                <td><button class="actions-btn">Actions</button></td>
-              </tr>
-
-              <tr>
-                <td>
-                  <div class="avatar">
-                    <img src="/assets/images/default-avatar.png" alt="Student Avatar" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHZpZXdCb3g9IjAgMCA0NSA0NSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjIyLjUiIHI9IjIyLjUiIGZpbGw9IiNFRUVFRUUiLz4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjE3IiByPSI3IiBmaWxsPSIjQzRDNEM0Ii8+CjxwYXRoIGQ9Ik0xNCAyNGMtMS41IDAtMi44IDEuMi0yLjggMi44djQuNWMwIDIuMiAxLjggNCA0IDRoOC4yYzIuMiAwIDQgMS44IDQgNFYyNmMwLTEuNi0xLjItMi44LTIuOC0yLjh6IiBmaWxsPSIjQzRDNEM0Ii8+Cjwvc3ZnPg=='">
-                  </div>
-                </td>
-                <td>
-                  <span class="name">Student Name</span><br>
-                  <span class="id">25126358</span>
-                </td>
-                <td>
-                  Basic 1 A <br>
-                  <span class="sub-text">Basic 1</span>
-                </td>
-                <td>18 years</td>
-                <td><span class="status active">● Active</span></td>
-                <td><button class="actions-btn">Actions</button></td>
-              </tr>
-        
-              <tr>
-                <td>
-                  <div class="avatar">
-                    <img src="/assets/images/default-avatar.png" alt="Student Avatar" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHZpZXdCb3g9IjAgMCA0NSA0NSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjIyLjUiIHI9IjIyLjUiIGZpbGw9IiNFRUVFRUUiLz4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjE3IiByPSI3IiBmaWxsPSIjQzRDNEM0Ii8+CjxwYXRoIGQ9Ik0xNCAyNGMtMS41IDAtMi44IDEuMi0yLjggMi44djQuNWMwIDIuMiAxLjggNCA0IDRoOC4yYzIuMiAwIDQgMS44IDQgNFYyNmMwLTEuNi0xLjItMi44LTIuOC0yLjh6IiBmaWxsPSIjQzRDNEM0Ii8+Cjwvc3ZnPg=='">
-                  </div>
-                </td>
-                <td>
-                  <span class="name">Nola Baumbach</span><br>
-                  <span class="id">25096539</span>
-                </td>
-                <td>
-                  No class assigned <br>
-                  <span class="sub-text">Basic 3</span>
-                </td>
-                <td>7 years</td>
-                <td><span class="status active">● Active</span></td>
-                <td><button class="actions-btn">Actions</button></td>
-              </tr>
+            <tbody id="studentsTableBody">
+              <!-- Students will be loaded dynamically here -->
             </tbody>
           </table>
         </div>
@@ -336,6 +186,7 @@
 </body>
   <script src="common.js"></script>
   <script src="SSMP.js"></script>
+  <script src="shared-data.js"></script>
   <script src="students.js"></script>
 
 </html>

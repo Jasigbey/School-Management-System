@@ -506,3 +506,11 @@ function initBackButton() {
     }
 }
 
+// Logout function for admin portal
+function logout() {
+    if (confirm('Are you sure you want to logout?')) {
+        localStorage.removeItem('schoolsys_user');
+        window.location.href = 'login.html';
+    }
+}
+

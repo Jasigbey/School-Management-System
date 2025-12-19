@@ -1,8 +1,130 @@
 // Students page functionality
 document.addEventListener('DOMContentLoaded', () => {
+    loadStudents();
     initStudentActions();
     initSearchFunctionality();
 });
+
+// Load students from localStorage or shared-data
+function loadStudents() {
+    let students = [];
+    
+    // Try to load from shared-data system first
+    if (typeof SharedData !== 'undefined') {
+        students = SharedData.getStudents();
+    } else {
+        // Fallback to localStorage
+        const studentsData = localStorage.getItem('students');
+        if (studentsData) {
+            try {
+                students = JSON.parse(studentsData);
+            } catch (e) {
+                console.error('Error parsing students data:', e);
+            }
+        }
+    }
+
+    // Always render students (will show empty state if no students)
+    renderStudents(students);
+}
+
+// Render students in the table
+function renderStudents(students) {
+    const tbody = document.getElementById('studentsTableBody') || document.querySelector('tbody');
+    if (!tbody) return;
+
+    // Always clear existing rows first
+    tbody.innerHTML = '';
+
+    if (students.length === 0) {
+        // Show empty state message
+        const emptyRow = document.createElement('tr');
+        emptyRow.innerHTML = `
+            <td colspan="6" style="text-align: center; padding: 40px; color: #6b7280;">
+                <div style="font-size: 16px; margin-bottom: 8px;">No students found</div>
+                <div style="font-size: 14px;">Click "New student" to add your first student</div>
+            </td>
+        `;
+        tbody.appendChild(emptyRow);
+        return;
+    }
+
+    students.forEach(student => {
+        const row = createStudentRow(student);
+        tbody.appendChild(row);
+    });
+
+    // Re-initialize action buttons for new rows
+    setTimeout(() => {
+        initStudentActions();
+    }, 100);
+}
+
+// Create a student table row
+function createStudentRow(student) {
+    const row = document.createElement('tr');
+    
+    // Calculate age if not provided
+    const age = student.age || calculateAge(student.dateOfBirth) || 'N/A';
+    const ageText = age !== 'N/A' ? `${age} years` : 'N/A';
+    
+    // Get photo or use default
+    const photoSrc = student.photo || '/assets/images/default-avatar.png';
+    const photoFallback = "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHZpZXdCb3g9IjAgMCA0NSA0NSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjIyLjUiIHI9IjIyLjUiIGZpbGw9IiNFRUVFRUUiLz4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjE3IiByPSI3IiBmaWxsPSIjQzRDNEM0Ii8+CjxwYXRoIGQ9Ik0xNCAyNGMtMS41IDAtMi44IDEuMi0yLjggMi44djQuNWMwIDIuMiAxLjggNCA0IDRoOC4yYzIuMiAwIDQgMS44IDQgNFYyNmMwLTEuNi0xLjItMi44LTIuOC0yLjh6IiBmaWxsPSIjQzRDNEM0Ii8+Cjwvc3ZnPg==";
+    
+    // Get class name
+    const className = student.currentClass || 'N/A';
+    const classParts = className.split(' ');
+    const classLevel = classParts.length > 1 ? classParts.slice(0, -1).join(' ') : className;
+    
+    // Get student name
+    const fullName = student.fullName || `${student.firstName} ${student.lastName || ''} ${student.otherNames || ''}`.trim();
+    
+    // Get admission number or ID
+    const studentId = student.admissionNumber || student.id || 'N/A';
+    
+    // Status
+    const status = student.status || 'Active';
+    const statusClass = status.toLowerCase() === 'active' ? 'active' : 'inactive';
+
+    row.innerHTML = `
+        <td>
+            <div class="avatar">
+                <img src="${photoSrc}" alt="Student Avatar" onerror="this.src='${photoFallback}'">
+            </div>
+        </td>
+        <td>
+            <span class="name">${fullName}</span><br>
+            <span class="id">${studentId}</span>
+        </td>
+        <td>
+            ${className} <br>
+            <span class="sub-text">${classLevel}</span>
+        </td>
+        <td>${ageText}</td>
+        <td><span class="status ${statusClass}">● ${status}</span></td>
+        <td><button class="actions-btn">Actions</button></td>
+    `;
+
+    // Store student data in row for actions
+    row.dataset.studentId = student.id || studentId;
+    row.dataset.studentData = JSON.stringify(student);
+
+    return row;
+}
+
+// Calculate age from date of birth
+function calculateAge(dateOfBirth) {
+    if (!dateOfBirth) return null;
+    const today = new Date();
+    const birthDate = new Date(dateOfBirth);
+    let age = today.getFullYear() - birthDate.getFullYear();
+    const monthDiff = today.getMonth() - birthDate.getMonth();
+    if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDate.getDate())) {
+        age--;
+    }
+    return age;
+}
 
 // Initialize student action buttons
 function initStudentActions() {
@@ -169,44 +291,28 @@ function viewStudent(row) {
     document.body.appendChild(modal);
 }
 
-// Edit student (redirects to edit attendance page)
+// Edit student (redirects to student edit form)
 function editStudent(row) {
-    const cells = row.querySelectorAll('td');
-    const studentName = cells[1].querySelector('.name')?.textContent || 'Student Name';
-    const studentId = cells[1].querySelector('.id')?.textContent || 'ID';
-    const classInfo = cells[2].textContent.trim();
-
-    // Extract class information for attendance context
-    const classMatch = classInfo.match(/([A-Za-z\s]+)\s*(\d+)/);
-    let classroom = classInfo;
-    let term = '1st Term'; // Default term
-
-    if (classMatch) {
-        classroom = classMatch[1].trim() + ' ' + classMatch[2];
+    // Get student data from row dataset
+    const studentDataStr = row.dataset.studentData;
+    if (!studentDataStr) {
+        alert('Student data not found');
+        return;
     }
 
-    // Store student data for editing in attendance context
-    const studentData = {
-        name: studentName,
-        id: studentId,
-        classroom: classroom,
-        term: term,
-        date: new Date().toISOString().split('T')[0], // Today's date
-        rowIndex: Array.from(row.parentElement.children).indexOf(row)
-    };
+    try {
+        const studentData = JSON.parse(studentDataStr);
+        
+        // Store student data for editing
+        localStorage.setItem('editingStudentData', JSON.stringify(studentData));
+        localStorage.setItem('isEditingStudent', 'true');
 
-    localStorage.setItem('editingStudent', JSON.stringify(studentData));
-
-    // Navigate to edit attendance page with student context
-    const params = new URLSearchParams({
-        studentId: studentId,
-        studentName: studentName,
-        classroom: classroom,
-        term: term,
-        date: studentData.date
-    });
-
-    window.location.href = `Edit-Attendance.html?${params.toString()}`;
+        // Navigate to New-students page for editing
+        window.location.href = 'New-students.html';
+    } catch (e) {
+        console.error('Error parsing student data:', e);
+        alert('Error loading student data for editing');
+    }
 }
 
 // Change student status

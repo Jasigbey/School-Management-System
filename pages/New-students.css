@@ -165,6 +165,8 @@ i {
   padding: 30px;
   margin-left: 240px;
   margin-top: 70px;
+  background-color: #f8f9fa;
+  min-height: calc(100vh - 70px);
 }
 
 body {
@@ -419,17 +421,11 @@ i {
 }
 
 .title {
-  margin: 0 0 25px;
-  font-size: 26px;
-  font-weight: 600;
-  color: #1d2433;
-}
-
-.form-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px 40px;
-  margin-bottom: 40px;
+  margin: 0 0 30px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f2a3b;
+  font-family: "Poppins", sans-serif;
 }
 
 .form-group {
@@ -454,20 +450,28 @@ label span {
 input,
 select,
 textarea {
-  padding: 10px 10px;
-  border: 1px solid #d3d9e1;
+  padding: 12px 16px;
+  border: 2px solid #e5e7eb;
   border-radius: 8px;
   background: white;
   font-size: 15px;
+  font-family: "Poppins", sans-serif;
   outline: none;
-  transition: border .2s ease;
+  transition: all 0.2s ease;
+  color: #1f2937;
 }
 
 input:focus,
 select:focus,
 textarea:focus {
-  border-color: #4b8bff;
-  box-shadow: 0 0 0 3px rgba(75, 139, 255, 0.15);
+  border-color: #0f2a3b;
+  box-shadow: 0 0 0 3px rgba(15, 42, 59, 0.1);
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+  border-color: #d1d5db;
 }
 
 textarea {
@@ -520,84 +524,131 @@ textarea {
 
 .form-container {
   background: white;  
-  border-radius: 15px;
-  border:1px solid gainsboro;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  height: 80%;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  margin-bottom: 30px;
 }
 
 .first-div {
   display: flex;
- background-color: white;
- height: 70px;
- border-bottom: 1px solid gainsboro;
-
- 
+  background-color: #f9fafb;
+  height: 80px;
+  border-bottom: 2px solid #e5e7eb;
+  padding: 0;
 }
 
 .tab{
   height: 100%;
   width: 25%; 
-  border-radius: 0px 20px 20px 0px;
-  border-right: 1px solid gainsboro;
-display: flex;
-justify-content: center;
-align-items: center;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
 }
+
+.tab:hover {
+  background-color: #f3f4f6;
+}
+
 .tab-active{
   height: 100%;
   width: 25%;
-  border-radius: 0px 20px 20px 0px;
-  border-right: 1px solid gainsboro;
-display: flex;
-justify-content: center;
-align-items: center;
-  background-color: #062b45;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0f2a3b;
   color: white;
+  position: relative;
+}
+
+.tab-active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #2563eb;
 }
 
 
 .logo-tab-circle{
-  height: 45px;
-  width: 45px;
- padding: 10px;
-  border-radius: 50px;
-  border: 2px solid rgb(85, 85, 85);
+  height: 40px;
+  width: 40px;
+  padding: 8px;
+  border-radius: 50%;
+  border: 2px solid #9ca3af;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
 }
 
+.tab:hover .logo-tab-circle {
+  border-color: #6b7280;
+  background-color: #f3f4f6;
+}
 
 .logo-tab-circle-active{
-  height: 45px;
-  width: 45px;
- padding: 10px;
-  border-radius: 50px;
+  height: 40px;
+  width: 40px;
+  padding: 8px;
+  border-radius: 50%;
   border: 2px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.2);
 }
 
 
 
 .tab .fa {
-  font-size: 20px;
-  margin-right: 10px;
-  color: rgb(85, 85, 85);
+  font-size: 18px;
+  color: #6b7280;
+}
+
+.tab-active .fa {
+  color: white;
 }
 
 .info-text{
-
-  width: 75%;
+  width: auto;
   display: flex;
   align-items: center;  
-  padding-left: 10px;
-  
+  padding-left: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+}
 
+.tab-active .info-text {
+  color: white;
+  font-weight: 600;
 }
 
 .form-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 20px 40px;
+  gap: 24px 32px;
   margin-bottom: 40px;
-  padding: 20px;
+  padding: 30px;
+}
+
+.second-div h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f2a3b;
+  margin-bottom: 20px;
+  font-family: "Poppins", sans-serif;
+  padding: 0 30px;
+  padding-top: 30px;
 }
 
 .form-group {
@@ -643,24 +694,46 @@ textarea {
   resize: vertical;
 }
 
+.file-input {
+  padding: 12px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+  font-size: 15px;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.file-input:hover {
+  border-color: #d1d5db;
+}
+
 .file-input::file-selector-button {
-  background: #3065ba;
+  background: #0f2a3b;
   color: white;
   padding: 8px 16px;
   border: none;
   border-radius: 6px;
   cursor: pointer;
   font-size: 14px;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  margin-right: 12px;
+  transition: all 0.2s ease;
 }
 
 .file-input::file-selector-button:hover {
-  background: #2563eb;
+  background: #0a1f2e;
 }
 
 .button-group {
   display: flex;
-  justify-content: space-between;
-  padding: 10px 20px 20px 20px;
+  justify-content: flex-end;
+  padding: 20px 30px 30px 30px;
+  border-top: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+  margin-top: 0;
 }
 
 .back-button-2 {
@@ -680,16 +753,25 @@ textarea {
 }
 
 .next-button {
-  padding: 10px 20px;
+  padding: 12px 28px;
   border-radius: 8px;
   border: none;
   font-size: 15px;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
   cursor: pointer;
-  background-color: #062b45;
+  background-color: #0f2a3b;
   color: white;
-  transition: 0.2s ease;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(15, 42, 59, 0.2);
 }
 
 .next-button:hover {
-  background-color: #041e33;
+  background-color: #0a1f2e;
+  box-shadow: 0 4px 8px rgba(15, 42, 59, 0.3);
+  transform: translateY(-1px);
+}
+
+.next-button:active {
+  transform: translateY(0);
 }

@@ -2,8 +2,10 @@
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family: 'Lato', sans-serif;
+  
 }
+
+
 
 .header-section {
     position: fixed;
@@ -41,7 +43,7 @@
 }
 
 body {
-    font-family: "Poppins", sans-serif;
+    font-family: "lato", sans-serif;
     background-color: #f8f9fa;
     overflow-x: hidden;
 }
@@ -95,9 +97,7 @@ body {
     margin-left: 100px;
 }
 
-.back-button:hover {
-    background-color: rgba(255, 255, 255, 0.1);
-}
+
 
 .back-button i {
     color: white;
@@ -179,6 +179,8 @@ body {
     display: flex;
     min-height: calc(100vh - 60px);
     height: auto;
+    overflow-x: hidden;
+    width: 100%;
 }
 
 .Navigation-section {
@@ -193,21 +195,74 @@ body {
     bottom: 0;
     width: 260px;
     overflow-y: auto;
+    overflow-x: hidden;
+    transition: width 0.3s ease, padding 0.3s ease;
+    z-index: 100;
 }
 
-/* Collapsed nav: slide navigation out and expand dashboard */
-body.nav-collapsed .Navigation-section{
-    transform: translateX(-240px);
-    transition: transform .28s ease;
+/* Collapsed nav: show only icons */
+body.nav-collapsed .Navigation-section {
+    width: 80px !important;
+    padding: 10px 5px !important;
+    transform: none !important;
+    transition: width 0.3s ease, padding 0.3s ease;
+    overflow-x: hidden;
 }
 
-body.nav-collapsed .Dashboard-section{
-    margin-left: 20px;
-    transition: margin-left .28s ease;
+/* Hide school name text and divider when collapsed, show only logo centered */
+body.nav-collapsed .Navigation-section > div:first-child {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+}
+
+body.nav-collapsed .Navigation-section > div:first-child > div:first-of-type {
+    display: none !important; /* Hide divider */
+}
+
+body.nav-collapsed .Navigation-section > div:first-child > div:last-child {
+    display: none !important; /* Hide school name text */
+}
+
+body.nav-collapsed .Navigation-section > div:first-child svg {
+    width: 40px !important;
+    height: 40px !important;
+    margin: 0 !important;
+}
+
+body.nav-collapsed .Navigation-section ul li button {
+    justify-content: center;
+    padding: 0;
+}
+
+body.nav-collapsed .Navigation-section ul li button i {
+    margin-right: 0;
+}
+
+body.nav-collapsed .Navigation-section ul li div {
+    display: none;
+}
+
+body.nav-collapsed .Navigation-section ul li button::after {
+    content: none;
+}
+
+/* Adjust dashboard section when nav is collapsed */
+body.nav-collapsed .Dashboard-section {
+    margin-left: 80px !important;
+    width: calc(100% - 80px) !important;
+    max-width: calc(100% - 80px) !important;
+    padding-left: 40px;
+    padding-right: 40px;
+    transition: margin-left 0.3s ease, width 0.3s ease;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
 }
 
 /* Smooth transitions when toggling back */
-.Navigation-section{transition: transform .28s ease}
 .Dashboard-section{transition: margin-left .28s ease}
 
 ul {
@@ -230,6 +285,31 @@ ul button {
     color: white;
     font-weight: bold;
     cursor: pointer;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* Hide button text when collapsed, show only icons */
+body.nav-collapsed ul button {
+    justify-content: center;
+    padding: 0;
+    min-width: 40px;
+}
+
+body.nav-collapsed ul button i {
+    margin: 0 !important;
+    font-size: 18px;
+}
+
+/* Hide text content in buttons when collapsed - target text nodes */
+body.nav-collapsed ul button {
+    font-size: 0;
+    line-height: 0;
+}
+
+body.nav-collapsed ul button i {
+    font-size: 18px !important;
+    display: inline-block;
 }
 
 ul button:hover {
@@ -245,6 +325,11 @@ ul button.active {
     font-weight: 700;
     padding-left: 18px;
     position: relative;
+}
+
+body.nav-collapsed ul button.active {
+    padding-left: 0;
+    justify-content: center;
 }
 
 ul button.active::before{
@@ -266,32 +351,48 @@ i {
 .Dashboard-section {
     flex-grow: 1;
     padding: 20px;
-    margin-left: 240px;
+    margin-left: 260px;
     margin-top: 70px;
     overflow-x: auto;
-    width: calc(100% - 240px);
+    width: calc(100% - 260px);
+    max-width: calc(100% - 260px);
+    min-width: 0;
     background-color: #f8f9fa;
+    transition: margin-left 0.3s ease, width 0.3s ease;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
 }
 
 .button-div button {
     height: 35px;
     width: 110px;
     border-radius: 10px;
-    border: 1px solid #e0e0e0;
+    border: 1.5px solid #0b5cbf;
     background-color: white;
     cursor: pointer;
     transition: all 0.2s ease;
-    font-weight: 500;
+    font-weight: 700;
+    color: #0b5cbf;
 }
 
-.button-div button:hover {
-    background-color: #f5f5f5;
-    border-color: #0c2e52;
-    color: #0c2e52;
-}
+
 
 .button-div button:hover {
-    background-color: rgb(245, 245, 245, 0.7);
+    background-color: rgb(11, 92, 191, 0.1);
+}
+
+.progress {
+  width: 100%;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 10px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: black;
+  border-radius: 10px;
 }
 
 .Stats-section {
@@ -306,18 +407,24 @@ i {
     align-content: center;
     justify-content: center;
     background-color: white;
-    border: 1px solid #e0e0e0;
+    border: 1px solid rgba(66, 103, 178, 0.5);
     border-radius: 10px;
     display: grid;
-    grid-template-rows: 40px 50px 40px;
-    padding: 20px;
+    grid-template-rows: 40px 55px 35px;
+    padding: 19px;
     box-shadow: 0 2px 4px rgba(0,0,0,0.08);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.box-styling:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0,0,0,0.12);
+
+
+
+.header-font{
+  font-size: 22px;
+}
+
+.sub-font{
+  color: #4267B2;
 }
 
 .Attendance-Tracking {
@@ -325,7 +432,7 @@ i {
     margin-left: 15px;
     margin-top: 10px;
     background-color: white;
-    border: 1px solid #e0e0e0;
+    border: 1px solid border: 1px solid rgb(66, 103, 178, 0.3);;
     border-radius: 10px;
     padding: 20px;
     box-shadow: 0 2px 4px rgba(0,0,0,0.08);
@@ -345,15 +452,7 @@ i {
     width: 100%;
 }
 
-.Class-Update-Table {
-    width: 100%;
-    border: 1px solid #e0e0e0;
-    border-collapse: separate;
-    border-spacing: 0;
-    border-radius: 10px;
-    overflow: hidden;
-    background-color: white;
-}
+
 
 .Class-Update h2 {
     font-size: 20px;
@@ -363,27 +462,24 @@ i {
     margin: 0 0 10px 0;
 }
 
-.Class-Update>div {
-    padding: 20px;
+.Class-Update div {
+    padding: 4px;
     border-radius: 10px;
     background-color: white;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
 }
 
 table.Class-Update-Table th,
 table.Class-Update-Table td {
     padding: 12px;
-    border-bottom: 1px solid #e0e0e0;
+    border-bottom: 1px solid #f1f5f9;
     border-left: none;
     text-align: left;
 }
 
-.page-container {
-  padding: 40px;
-  margin-left: 240px;
-  margin-top: 70px;
-  background-color: #f8f9fa;
-  flex-grow: 1;
+table.Class-Update-Table th {
+    background-color: #0f2a3b !important;
+    color: #ffffff !important;
+    font-weight: 700;
 }
 
 /* HEADER */
@@ -409,30 +505,6 @@ table.Class-Update-Table td {
   margin-top: 15px;
   display: flex;
   gap: 10px;
-}
-
-.btn {
-  padding: 10px 18px;
-  border-radius: 8px;
-  border: none;
-  color: white;
-  cursor: pointer;
-  font-size: 14px;
-  font-weight: 600;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
-}
-
-.btn-blue {
-  background: #0c2e52;
-}
-
-.btn-green {
-  background: #0b7a44;
 }
 
 /* FILTER BAR */
@@ -489,18 +561,18 @@ table {
 }
 
 thead {
-  background: #f5f5f5;
+  background: #0f2a3b;
 }
 
 thead tr {
-  background: #f5f5f5;
+  background: #0f2a3b;
   border-bottom: 2px solid #e0e0e0;
 }
 
 thead th {
   text-align: left;
   padding: 16px;
-  color: #333;
+  color: #ffffff;
   font-weight: 700;
   text-transform: uppercase;
   font-size: 12px;
@@ -530,135 +602,24 @@ tbody td {
   border-top: 1px solid #ececec;
 }
 
-.sub {
-  color: #9c9c9c;
-  font-size: 12px;
-  margin-top: 4px;
-}
-
-/* BADGES */
-.badge.regular {
-  background: #e7f4ed;
-  color: #16814e;
-  padding: 5px 10px;
-  border-radius: 8px;
-  font-size: 12px;
-}
-
-.count.present {
-  background: #e0f5e7;
-  padding: 6px 12px;
-  border-radius: 8px;
-  color: #16814e;
-}
-
-.count.absent {
-  background: #fde6e6;
-  padding: 6px 12px;
-  border-radius: 8px;
-  color: #d9534f;
-}
-
-.rate.red {
-  background: #fde6e6;
-  color: #d9534f;
-  padding: 6px 12px;
-  border-radius: 8px;
-}
-
-.rate.green {
-  background: #e0f5e7;
-  color: #16814e;
-  padding: 6px 12px;
-  border-radius: 8px;
-}
-
-/* ACTIONS */
-.actions {
-  display: flex;
-  gap: 15px;
-  align-items: center;
-}
-
-.link {
-  color: #1d5c8f;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-
-.link.green {
-  color: #0b7a44;
-}
-
-.menu-btn {
-  background: #062a3a;
-  border: none;
-  color: white;
-  padding: 6px 10px;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 18px;
-}
-
-.enrollment-button{
-display: flex;
-justify-content: space-between;
-}
-
-.New-enrollment-button{
-  height: 35px;
-  width: 150px;
-  border-radius: 10px;
-  border: 1px solid;
-  background-color: #123249;
-  color: white;
-  cursor: pointer;
-  font-weight: bold;
-  
-}
-.New-enrollment-button:hover {
-  background-color: rgba(18, 50, 73, 0.8);
-}
-
-.Bulk-enrollment-button{
-  height: 35px;
-  width: 150px;
-  border-radius: 10px;
-  border: 1px solid;
-  background-color:rgba(8, 71, 8);
-  color: white;
-  cursor: pointer;
-  font-weight: bold;
-}
-
-.Bulk-enrollment-button:hover {
-  background-color: rgba(8, 71, 8, 0.8);
-}
-
-.enrollment-details{
-  margin-top: 20px;
-  background-color: white;
-  padding: 20px;
-  border-radius: 10px;
-  height: 100%;
-}
-
     .Class-Update-Table {
       width: 100%;
-      border: 1px solid gainsboro;
+      border: 1px solid rgba(66, 103, 178, 0.5);
       border-collapse: separate;
       border-spacing: 0;
       border-radius: 10px;
-      border-bottom: 1px solid;
+      border-bottom: 1px solid rgba(66, 103, 178, 0.5);
       overflow: hidden;
-      padding: 3px;
     }
     .Class-Update-Table th, .Class-Update-Table td {
       text-align: left;
       padding: 10px;
-      border-bottom: 1px solid gainsboro;
+      border-bottom: 1px solid rgba(66, 103, 178, 0.5);
+    }
+    
+    .Class-Update-Table th {
+      background-color: #0f2a3b !important;
+      color: #ffffff !important;
     }
  
     .Class-Update-Table tr:hover{
@@ -673,8 +634,8 @@ background-color: rgb(250, 250, 250);
          .status {
            display: inline-block;
            padding: 5px 14px;
-           background-color: rgb(218, 236, 218);
-           color: green;
+           background-color: #fde6e6;
+           color: #fc150d;
            border-radius: 30px;
            font-size: 13px;
            font-weight: 500;
@@ -714,13 +675,21 @@ background-color: rgb(250, 250, 250);
 }
 
 .Academic-Calendar {
-    padding: 20px;
+    padding: 10px;
     background-color: white;
     margin-top: 20px;
-    border-radius: 10px;
+    border: 1px solid rgba(66, 103, 178, 0.5);
+    border-radius: 12px;
+    overflow: hidden;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
+}
+
+
+
+.left-div{
+border-right: 1px solid #e0e0e0;
 }
 
 .left-div, .right-div {
@@ -731,7 +700,7 @@ background-color: rgb(250, 250, 250);
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 0;
+    padding: 14px 10px;
     border-bottom: 1px solid #e0e0e0;
 }
 
@@ -941,24 +910,25 @@ background-color: rgb(250, 250, 250);
 
 /* Search highlight */
 .search-highlight {
-    background-color: #fff3cd !important;
+    background-color: rgba(37, 99, 235, 0.08) !important;
     transition: background-color 0.3s;
 }
 
 mark.ssmp-highlight {
-    background-color: #ffeb3b;
+    background-color: rgba(37, 99, 235, 0.18);
     padding: 2px 4px;
     border-radius: 3px;
 }
 
 mark.ssmp-highlight.current {
-    background-color: #ff9800;
+    background-color: #2563eb;
     color: white;
 }
 
 /* Interactive stats cards */
 .box-styling {
     cursor: pointer;
+    border: 1px solid rgb(66, 103, 178, 0.3);
 }
 
 .box-styling:hover {
@@ -972,7 +942,7 @@ mark.ssmp-highlight.current {
 }
 
 .Class-Update-Table tbody tr:hover {
-    background-color: #f8f9fa;
+    background-color: #f8fafc;
 }
 
 /* Scrollbar styling for dropdowns */

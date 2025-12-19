@@ -2,11 +2,10 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Lato', sans-serif;
 }
 
 body {
-    font-family: "Poppins", sans-serif;
+    font-family: "Lato", sans-serif;
     background-color: #f8f9fa;
 }
 
@@ -364,6 +363,7 @@ i {
 .table-wrapper {
     background: white;
     border-radius: 12px;
+    border: 1px solid rgb(66, 103, 178,0.4);
     padding: 0;
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
     overflow: hidden;
@@ -372,32 +372,70 @@ i {
 table {
     width: 100%;
     border-collapse: collapse;
+    table-layout: fixed;
     font-size: 14px;
 }
 
+/* Even column spacing */
+table th,
+table td {
+    padding: 16px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    vertical-align: middle;
+}
+
+/* Column widths for even spacing */
+table th:nth-child(1),
+table td:nth-child(1) {
+    width: 30%;
+    min-width: 150px;
+}
+
+table th:nth-child(2),
+table td:nth-child(2) {
+    width: 25%;
+    min-width: 120px;
+}
+
+table th:nth-child(3),
+table td:nth-child(3) {
+    width: 15%;
+    min-width: 100px;
+    text-align: center;
+}
+
+table th:nth-child(4),
+table td:nth-child(4) {
+    width: 30%;
+    min-width: 200px;
+}
+
 thead {
-    background: #f5f5f5;
+    background: #0f2a3b;
 }
 
 thead tr {
-    background: #f5f5f5;
+    background-color: #0f2a3b;
     border-bottom: 2px solid #e0e0e0;
 }
 
 thead th {
     text-align: left;
-    padding: 16px;
-    color: #333;
+    padding: 16px !important;
+    color: #ffffff;
     font-weight: 700;
     text-transform: uppercase;
     font-size: 12px;
     letter-spacing: 0.5px;
+    vertical-align: middle;
 }
 
 tbody td {
-    padding: 16px;
+    padding: 16px !important;
     border-bottom: 1px solid #e0e0e0;
     color: #333;
+    vertical-align: middle;
 }
 
 tbody tr {
@@ -471,7 +509,7 @@ tbody tr:last-child td {
 /* ACTIONS */
 .actions {
     display: flex;
-    gap: 12px;
+    gap: 10px;
     align-items: center;
 }
 
@@ -483,6 +521,9 @@ tbody tr:last-child td {
     gap: 5px;
     font-size: 13px;
     transition: color 0.2s ease;
+}
+.actions .link {
+    white-space: nowrap;
 }
 
 .link:hover {

@@ -157,6 +157,21 @@
             </button>
           </li>
         </ul>
+        
+        <div style="
+          margin-top: auto;
+          padding-top: 20px;
+          border-top: 1px solid rgba(255,255,255,0.1);
+          text-align: center;
+          font-size: 11px;
+          color: rgba(255,255,255,0.7);
+          line-height: 1.6;
+        ">
+          <div style="margin-bottom: 5px;">© 2025 School Management System</div>
+          <div style="font-size: 10px; color: rgba(255,255,255,0.6);">
+            Developed by: Benjamin Kataboh, Kluivert Oppong, Jude Asigbey
+          </div>
+        </div>
       </div>
       <div class="Dashboard-section">
         <div class="content-section">
@@ -174,55 +189,59 @@
           >
             <div
               style="
-                background: #e8f5e9;
+                border:1px solid rgb(66, 103, 178, 0.3);
+                background-color: rgb(69, 104, 173);
                 padding: 20px;
                 border-radius: 10px;
                 text-align: center;
               "
             >
-              <div style="font-size: 32px; font-weight: bold; color: #123249">
+              <div style="font-size: 32px; font-weight: bold; color: white">
                 92.5%
               </div>
-              <div style="color: #666; margin-top: 5px">Overall Attendance</div>
+              <div style="color: white; margin-top: 5px">Overall Attendance</div>
             </div>
             <div
               style="
-                background: #e3f2fd;
+               border:1px solid rgb(66, 103, 178, 0.3);
+                background-color: rgb(66, 103, 178);
                 padding: 20px;
                 border-radius: 10px;
                 text-align: center;
               "
             >
-              <div style="font-size: 32px; font-weight: bold; color: #123249">
+              <div style="font-size: 32px; font-weight: bold; color: white">
                 148
               </div>
-              <div style="color: #666; margin-top: 5px">Days Present</div>
+              <div style="color: white; margin-top: 5px">Days Present</div>
             </div>
             <div
               style="
-                background: #ffebee;
+             border:1px solid rgb(66, 103, 178, 0.3);
+                background-color: rgb(66, 103, 178);
                 padding: 20px;
                 border-radius: 10px;
                 text-align: center;
               "
             >
-              <div style="font-size: 32px; font-weight: bold; color: #123249">
+              <div style="font-size: 32px; font-weight: bold; color: white">
                 12
               </div>
-              <div style="color: #666; margin-top: 5px">Days Absent</div>
+              <div style="color: white; margin-top: 5px">Days Absent</div>
             </div>
             <div
               style="
-                background: #fff3e0;
+            border:1px solid rgb(66, 103, 178, 0.3);
+                background-color: rgb(66, 103, 178);
                 padding: 20px;
                 border-radius: 10px;
                 text-align: center;
               "
             >
-              <div style="font-size: 32px; font-weight: bold; color: #123249">
+              <div style="font-size: 32px; font-weight: bold; color: white">
                 3
               </div>
-              <div style="color: #666; margin-top: 5px">Days Late</div>
+              <div style="color: white; margin-top: 5px">Days Late</div>
             </div>
           </div>
           <div style="margin: 20px 0">
@@ -326,13 +345,6 @@
     </div>
     <script src="student-auth.js"></script>
     <script src="common.js"></script>
-    <script>
-      function logout() {
-        if (confirm("Logout?")) {
-          localStorage.removeItem("schoolsys_user");
-          window.location.href = "student-login.html";
-        }
-      }
-    </script>
+    <script src="student-attendance.js"></script>
   </body>
 </html>

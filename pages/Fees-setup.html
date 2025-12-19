@@ -12,6 +12,7 @@
     <link rel="shortcut icon" href="/assets/images/logo biz.png">
 
     <link rel="stylesheet" href="Fees-setup.css">
+    <link rel="stylesheet" href="/css/common.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
@@ -69,7 +70,7 @@
             text-align: left;
           ">
         <li>
-          <button style="margin-top: 20px" onclick="window.location.href='SSMP.html'">
+          <button style="margin-top: 20px" onclick="window.location.href='Dashboard.html'">
             <i class="fa fa-home" aria-hidden="true" style="margin-right: 10px"></i>Dashboard
           </button>
         </li>
@@ -102,16 +103,44 @@
           </button>
         </li>
         <li>
-          <button onclick="window.location.href='Terminal-Reports.html'">
-            <i class="fa fa-book" aria-hidden="true" style="margin-right: 10px"></i>Staff Earnings
+          <div>Fees Management</div>
+        </li>
+        <li>
+          <button onclick="window.location.href='Staff-Earnings.html'">
+            <i class="fas fa-money-check-alt" style="margin-right: 10px"></i>Staff Earnings
           </button>
         </li>
         <li>
-          <button onclick="window.location.href='Terminal-Reports.html'">
-            <i class="fa fa-book" aria-hidden="true" style="margin-right: 10px"></i>Exams
+          <button onclick="window.location.href='Exam-Timetable.html'">
+            <i class="fa fa-pencil" aria-hidden="true" style="margin-right: 10px"></i>Exams Timetable
+          </button>
+        </li>
+        <li>
+          <button onclick="window.location.href='Announcemets.html'">
+            <i class="fa fa-bullhorn" aria-hidden="true" style="margin-right: 10px"></i>Announcements
+          </button>
+        </li>
+        <li style="margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;">
+          <button onclick="logout()" style="color: #ff6b6b;">
+            <i class="fa fa-sign-out-alt" aria-hidden="true"></i>Logout
           </button>
         </li>
       </ul>
+      
+      <div style="
+        margin-top: auto;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        text-align: center;
+        font-size: 11px;
+        color: rgba(255,255,255,0.7);
+        line-height: 1.6;
+      ">
+        <div style="margin-bottom: 5px;">© 2025 School Management System</div>
+        <div style="font-size: 10px; color: rgba(255,255,255,0.6);">
+          Developed by: Benjamin Kataboh, Kluivert Oppong, Jude Asigbey
+        </div>
+      </div>
     </div>
 
     <div class="Dashboard-section">
@@ -156,18 +185,17 @@
 
             <div class="form-group">
               <label>Applicable Fees<span>*</span></label>
-              <select>
+              <select id="applicableFees" required>
                 <option value="">Select an option</option>
-                <option value="">Books (Ghc 200)</option>
-                <option value="">School fees(Ghc 900)</option>
-          
+                <option value="Books (Ghc 200)">Books (Ghc 200)</option>
+                <option value="School fees (Ghc 900)">School fees (Ghc 900)</option>
               </select>
-              <label>Select the additional optional fees to include in the bill</label>
+              <label style="font-size: 12px; color: #6b7280; margin-top: 4px; font-weight: 400;">Select the additional optional fees to include in the bill</label>
             </div>
 
             <div class="form-group">
-              <label>Admission date<span>*</span></label>
-              <input type="date">
+              <label>Payment Due Date<span>*</span></label>
+              <input type="date" id="paymentDueDate" required>
             </div>
 
           </form>
@@ -180,7 +208,7 @@
           <button onclick="window.location.href='New-students.html'" class="back-button-2">Back</button>
         </div>
         <div>
-          <button onclick="window.location.href='Students.html'" class="next-button">Next</button>
+          <button type="button" id="submitBtn" class="next-button">Complete & Save</button>
         </div>
       </div>
 
@@ -192,6 +220,8 @@
 
   </div>
   </div>
+  <script src="shared-data.js"></script>
+  <script src="Fees-setup.js"></script>
 </body>
 
 </html>

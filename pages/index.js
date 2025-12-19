@@ -27,8 +27,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 // ignore storage errors
             }
 
-            // For now redirect to a simple page (SSMP.html) or reload
-            const redirectTo = 'SSMP.html';
+            // Redirect to dashboard page
+            const redirectTo = 'Dashboard.html';
             window.location.href = redirectTo;
         });
     }

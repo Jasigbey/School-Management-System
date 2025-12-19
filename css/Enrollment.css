@@ -294,12 +294,12 @@ i {
 }
 
 .table thead {
-    background-color: #f9fafb;
+    background-color: #0f2a3b;
 }
 
 .table th {
     padding: 16px;
-    color: #333;
+    color: #ffffff;
     font-weight: 700;
     text-transform: uppercase;
     font-size: 12px;

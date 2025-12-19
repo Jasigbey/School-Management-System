@@ -3,11 +3,11 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Lato', sans-serif;
+   
 }
 
 body {
-    font-family: "Poppins", sans-serif;
+    font-family: "Lato", sans-serif;
     background-color: #f8f9fa;
     overflow-x: hidden;
 }
@@ -128,12 +128,27 @@ body {
     justify-content: center;
     cursor: pointer;
     margin: 0 25px 0 0;
+    position: relative;
+    z-index: 10002;
+    pointer-events: auto;
+    min-width: 40px;
+    min-height: 40px;
+    padding: 8px;
 }
 
 .notification-button i,
 .profile-button i {
     color: white;
     font-size: 22px;
+    pointer-events: none;
+    z-index: 10003;
+}
+
+.notification-button:hover,
+.profile-button:hover {
+    opacity: 0.8;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
 }
 
 .page {
@@ -216,6 +231,7 @@ ul button.active::before {
     margin-left: 260px;
     margin-top: 0;
     transition: margin-left 0.3s ease-in-out;
+    font-family: "Poppins", sans-serif;
 }
 
 body.nav-collapsed .Dashboard-section {
@@ -225,10 +241,25 @@ body.nav-collapsed .Dashboard-section {
 .welcome-card {
     background: white;
     border-radius: 20px;
-    border: 1px solid #e0e0e0;
+    border: 1px solid rgb(66, 103, 178, 0.5);
     padding: 30px;
     margin-bottom: 30px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    font-family: "Poppins", sans-serif;
+}
+
+.welcome-card h1,
+.welcome-card h2,
+.welcome-card h3 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    color: #0f2a3b;
+}
+
+.welcome-card p {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    color: #555;
 }
 
 .stats-grid {
@@ -242,7 +273,7 @@ body.nav-collapsed .Dashboard-section {
     background: white;
     border-radius: 15px;
     padding: 25px;
-    border: 1px solid #e0e0e0;
+    border: 1px solid rgb(66, 103, 178, 0.3);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
     transition: transform 0.2s, box-shadow 0.2s;
 }
@@ -268,58 +299,79 @@ body.nav-collapsed .Dashboard-section {
 .stat-card .icon.orange { background: #123249; color: #ffffff; }
 .stat-card .icon.purple { background: #123249; color: #ffffff; }
 
+.stat-card {
+    font-family: "Poppins", sans-serif;
+}
+
 .stat-card h3 {
     color: #666;
     font-size: 14px;
     font-weight: 500;
     margin-bottom: 8px;
+    font-family: "Poppins", sans-serif;
 }
 
 .stat-card .value {
     font-size: 32px;
-    font-weight: bold;
+    font-weight: 700;
     color: #333;
     margin-bottom: 5px;
+    font-family: "Poppins", sans-serif;
 }
 
 .stat-card .label {
     color: #999;
     font-size: 12px;
+    font-family: "Poppins", sans-serif;
 }
 
 .content-section {
     background: white;
     border-radius: 15px;
     padding: 25px;
-    border: 1px solid #e0e0e0;
+border: 1px solid rgb(66, 103, 178, 0.3);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
     margin-bottom: 30px;
+    font-family: "Poppins", sans-serif;
 }
 
 .content-section h2 {
-    font-size: 20px;
-    font-weight: 600;
+    font-size: 28px;
+    font-weight: 700;
     margin-bottom: 20px;
-    color: #333;
+    color: #0f2a3b;
+    font-family: "Poppins", sans-serif;
+}
+
+.content-section p,
+.content-section div,
+.content-section span {
+    font-family: "Poppins", sans-serif;
 }
 
 table {
     width: 100%;
     border-collapse: collapse;
+    font-family: "Poppins", sans-serif;
 }
 
 table th,
 table td {
-    padding: 12px;
+    padding: 16px;
     text-align: left;
     border-bottom: 1px solid #e0e0e0;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
 }
 
 table th {
-    background-color: #f8f9fa;
-    font-weight: 600;
-    color: #666;
-    font-size: 14px;
+    background-color: #0f2a3b;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-family: "Poppins", sans-serif;
 }
 
 table tr:hover {
@@ -327,11 +379,12 @@ table tr:hover {
 }
 
 .status-badge {
-    padding: 4px 12px;
-    border-radius: 12px;
+    padding: 6px 12px;
+    border-radius: 6px;
     font-size: 12px;
     font-weight: 600;
     display: inline-block;
+    font-family: "Poppins", sans-serif;
 }
 
 .status-badge.present {
@@ -355,13 +408,19 @@ table tr:hover {
 }
 
 .btn {
-    padding: 10px 20px;
+    padding: 10px 18px;
     border: none;
     border-radius: 8px;
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
-    transition: all 0.2s;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    font-family: "Poppins", sans-serif;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
 }
 
 .btn-primary {
@@ -374,23 +433,240 @@ table tr:hover {
 }
 
 .btn-secondary {
-    background: #e0e0e0;
-    color: #333;
+background-color: rgb(66, 103, 178);
+    color: white;
 }
 
 .btn-secondary:hover {
-    background: #d0d0d0;
+    background:rgb(66, 103, 178, 0.8);
 }
 
 .empty-state {
     text-align: center;
     padding: 60px 20px;
     color: #999;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Typography for main content area - matching admin portal */
+.Dashboard-section h1,
+.Dashboard-section h2,
+.Dashboard-section h3,
+.Dashboard-section h4,
+.Dashboard-section h5,
+.Dashboard-section h6 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    color: #0f2a3b;
+}
+
+.Dashboard-section p,
+.Dashboard-section span,
+.Dashboard-section div,
+.Dashboard-section a,
+.Dashboard-section li {
+    font-family: "Poppins", sans-serif;
+}
+
+/* Page header styling to match admin */
+.page-header h2 {
+    font-size: 28px;
+    color: #0f2a3b;
+    font-weight: 700;
+    font-family: "Poppins", sans-serif;
+}
+
+.breadcrumbs {
+    font-size: 14px;
+    color: #8b8b8b;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Ensure dropdowns appear above everything */
+.dropdown-menu {
+    z-index: 20000 !important;
+}
+
+/* Profile form input styling */
+.Dashboard-section input[type="text"],
+.Dashboard-section input[type="email"],
+.Dashboard-section input[type="tel"],
+.Dashboard-section input[type="date"],
+.Dashboard-section textarea {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.Dashboard-section input:focus,
+.Dashboard-section textarea:focus {
+    outline: none;
+    border-color: #0c2e52;
+    box-shadow: 0 0 0 3px rgba(12, 46, 82, 0.1);
+}
+
+.Dashboard-section label {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
 }
 
 .empty-state i {
     font-size: 48px;
     margin-bottom: 15px;
     opacity: 0.5;
+}
+
+/* Modal Styles for Attendance and Grades */
+.attendance-modal,
+.grades-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    font-family: "Poppins", sans-serif;
+}
+
+.attendance-modal-content,
+.grades-modal-content {
+    background: white;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.attendance-modal-header,
+.grades-modal-header {
+    padding: 20px 24px;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.attendance-modal-header h3,
+.grades-modal-header h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #0f2a3b;
+    font-weight: 700;
+}
+
+.attendance-modal-close,
+.grades-modal-close {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #999;
+    cursor: pointer;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.attendance-modal-close:hover,
+.grades-modal-close:hover {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.attendance-modal-body,
+.grades-modal-body {
+    padding: 24px;
+}
+
+.attendance-modal-footer,
+.grades-modal-footer {
+    padding: 16px 24px;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+/* Fees Modal Styles */
+.fees-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    font-family: "Poppins", sans-serif;
+}
+
+.fees-modal-content {
+    background: white;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.fees-modal-header {
+    padding: 20px 24px;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fees-modal-header h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #0f2a3b;
+    font-weight: 700;
+}
+
+.fees-modal-close {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #999;
+    cursor: pointer;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.fees-modal-close:hover {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.fees-modal-body {
+    padding: 24px;
+}
+
+.fees-modal-footer {
+    padding: 16px 24px;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
 }
 

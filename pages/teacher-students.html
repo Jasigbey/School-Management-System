@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Students - Teacher Portal</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo biz.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo biz.png">
+    <link rel="shortcut icon" href="/assets/images/logo biz.png">
+
+    <link rel="stylesheet" href="/css/teacher-portal.css" />
+    <link rel="stylesheet" href="/css/common.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body>
+    <div class="header-section">
+      <div class="left-side">
+        <div class="logo-2"><img src="/assets/images/logo biz.png" alt="" /></div>
+        <div class="back-button"><i class="fa fa-chevron-left"></i></div>
+      </div>
+      <div class="right-side">
+        <div class="search-bar"><i class="fa fa-search"></i><input type="text" placeholder="Search..." /></div>
+        <div class="notification-button"><i class="fa fa-bell"></i></div>
+        <div class="profile-button"><i class="fa fa-user-circle"></i></div>
+      </div>
+    </div>
+    <div class="page">
+      <div class="Navigation-section">
+        <div style="width: 200px; display: flex; align-items: center;">
+          <svg class="BI" width="64px" height="64px" viewBox="0 0 64 64"><rect fill="#030712" cx="32" width="64" height="64" cy="32" r="32"/><text x="50%" y="50%" style="color: #FFFFFF; font-size: 28;" alignment-baseline="middle" text-anchor="middle" fill="#FFFFFF">BI</text></svg>
+          <div style="width: 2px; height: 40px; background-color: #e0e0e0; margin: 0 15px"></div>
+          <div style="display: block; margin-left: 20px">
+            <div class="active-school" style="color: grey">Teacher Portal</div>
+            <div class="school-name" style="color: grey">Bridge International</div>
+          </div>
+        </div>
+        <ul style="display: flex; flex-direction: column; gap: 10px; text-align: left;">
+          <li><button style="margin-top: 20px" onclick="window.location.href='teacher-dashboard.html'"><i class="fa fa-home"></i>Dashboard</button></li>
+          <li><button onclick="window.location.href='teacher-profile.html'"><i class="fa fa-user"></i>My Profile</button></li>
+          <li><button onclick="window.location.href='teacher-classes.html'"><i class="fa fa-chalkboard-teacher"></i>My Classes</button></li>
+          <li><button class="active" onclick="window.location.href='teacher-students.html'"><i class="fa fa-users"></i>My Students</button></li>
+          <li><button onclick="window.location.href='teacher-attendance.html'"><i class="fa fa-check-circle"></i>Attendance</button></li>
+          <li><button onclick="window.location.href='teacher-grading.html'"><i class="fa fa-graduation-cap"></i>Grading</button></li>
+          <li><button onclick="window.location.href='teacher-timetable.html'"><i class="fa fa-calendar"></i>My Timetable</button></li>
+          <li><button onclick="window.location.href='teacher-announcements.html'"><i class="fa fa-bullhorn"></i>Announcements</button></li>
+          <li style="margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;"><button onclick="logout()" style="color: #ff6b6b;"><i class="fa fa-sign-out-alt"></i>Logout</button></li>
+        </ul>
+        
+        <div style="
+          margin-top: auto;
+          padding-top: 20px;
+          border-top: 1px solid rgba(255,255,255,0.1);
+          text-align: center;
+          font-size: 11px;
+          color: rgba(255,255,255,0.7);
+          line-height: 1.6;
+        ">
+          <div style="margin-bottom: 5px;">© 2025 School Management System</div>
+          <div style="font-size: 10px; color: rgba(255,255,255,0.6);">
+            Developed by: Benjamin Kataboh, Kluivert Oppong, Jude Asigbey
+          </div>
+        </div>
+      </div>
+      <div class="Dashboard-section">
+        <div class="content-section">
+          <h2><i class="fa fa-users" style="margin-right: 10px;"></i>My Students</h2>
+          <div class="filter-bar">
+            <div>
+              <select id="classFilter" style="padding: 10px; border: 1px solid #e0e0e0; border-radius: 8px; font-size: 14px; margin-right: 10px;">
+                <option>All Classes</option>
+                <option>Mathematics - Basic 5A</option>
+                <option>English - Basic 5B</option>
+                <option>Science - Basic 6A</option>
+              </select>
+            </div>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Student ID</th>
+                <th>Name</th>
+                <th>Class</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>STU-2025-001</td>
+                <td>Prince Mensah</td>
+                <td>Basic 5A</td>
+                <td>prince.mensah@school.com</td>
+                <td>+1234567890</td>
+                <td>
+                  <button class="btn btn-secondary" style="padding: 5px 15px; font-size: 12px;" onclick="viewStudent('STU-2025-001')">View</button>
+                </td>
+              </tr>
+              <tr>
+                <td>STU-2025-002</td>
+                <td>Sarah Johnson</td>
+                <td>Basic 5A</td>
+                <td>sarah.johnson@school.com</td>
+                <td>+1234567891</td>
+                <td>
+                  <button class="btn btn-secondary" style="padding: 5px 15px; font-size: 12px;" onclick="viewStudent('STU-2025-002')">View</button>
+                </td>
+              </tr>
+              <tr>
+                <td>STU-2025-003</td>
+                <td>Michael Brown</td>
+                <td>Basic 5B</td>
+                <td>michael.brown@school.com</td>
+                <td>+1234567892</td>
+                <td>
+                  <button class="btn btn-secondary" style="padding: 5px 15px; font-size: 12px;" onclick="viewStudent('STU-2025-003')">View</button>
+                </td>
+              </tr>
+              <tr>
+                <td>STU-2025-004</td>
+                <td>Emily Davis</td>
+                <td>Basic 6A</td>
+                <td>emily.davis@school.com</td>
+                <td>+1234567893</td>
+                <td>
+                  <button class="btn btn-secondary" style="padding: 5px 15px; font-size: 12px;" onclick="viewStudent('STU-2025-004')">View</button>
+                </td>
+              </tr>
+              <tr>
+                <td>STU-2025-005</td>
+                <td>David Wilson</td>
+                <td>Basic 5A</td>
+                <td>david.wilson@school.com</td>
+                <td>+1234567894</td>
+                <td>
+                  <button class="btn btn-secondary" style="padding: 5px 15px; font-size: 12px;" onclick="viewStudent('STU-2025-005')">View</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <script src="teacher-auth.js"></script>
+    <script src="common.js"></script>
+    <script src="teacher-students.js"></script>
+  </body>
+</html>
+

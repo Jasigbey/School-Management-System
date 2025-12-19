@@ -12,6 +12,7 @@
     <link rel="shortcut icon" href="/assets/images/logo biz.png">
 
     <link rel="stylesheet" href="Terminal-Reports.css" />
+    <link rel="stylesheet" href="/css/common.css" />
   <link
     href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans+Georgian:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
     rel="stylesheet" />
@@ -72,7 +73,7 @@
             text-align: left;
           ">
         <li>
-          <button style="margin-top: 20px" onclick="window.location.href='SSMP.html'">
+          <button style="margin-top: 20px" onclick="window.location.href='Dashboard.html'">
             <i class="fa fa-home" aria-hidden="true"></i>Dashboard
           </button>
         </li>
@@ -118,11 +119,31 @@
           </button>
         </li>
         <li>
-          <button onclick="window.location.href='Announcemets.html'"> >
+          <button onclick="window.location.href='Announcemets.html'">
             <i class="fa fa-bullhorn" aria-hidden="true"></i>Announcements
           </button>
         </li>
+        <li style="margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;">
+          <button onclick="logout()" style="color: #ff6b6b;">
+            <i class="fa fa-sign-out-alt" aria-hidden="true"></i>Logout
+          </button>
+        </li>
       </ul>
+      
+      <div style="
+        margin-top: auto;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        text-align: center;
+        font-size: 11px;
+        color: rgba(255,255,255,0.7);
+        line-height: 1.6;
+      ">
+        <div style="margin-bottom: 5px;">© 2025 School Management System</div>
+        <div style="font-size: 10px; color: rgba(255,255,255,0.6);">
+          Developed by: Benjamin Kataboh, Kluivert Oppong, Jude Asigbey
+        </div>
+      </div>
     </div>
 
     <div class="page-container">
@@ -132,7 +153,7 @@
 
         <div class="header-buttons">
           <button class="btn btn-blue">
-            <i class="fa fa-plus" style="margin-right: 8px"></i>New Button
+            <i class="fa fa-plus" style="margin-right: 8px"></i>New Report
           </button>
           
         </div>
@@ -158,7 +179,6 @@
         <table>
           <thead>
             <tr>
-              
               <th>Student Name</th>
               <th>Gender</th>
               <th>Class</th>
@@ -168,7 +188,6 @@
 
           <tbody>
             <tr>
-              
               <td>
                 Francis Mensah
                 <div class="sub">00335321</div>
@@ -183,7 +202,6 @@
             </tr>
 
             <tr>
-            
               <td>
                 Kofi Appiah
                 <div class="sub">00235642</div>
@@ -198,14 +216,12 @@
             </tr>
 
             <tr>
-            
               <td>
                 Michael Johnson
                 <div class="sub">00953421</div>
               </td>
               <td>Male</td>
               <td>Class 2 A</td>
-
               <td class="actions">
                 <span class="link"><i class="fa fa-eye" aria-hidden="true"></i> View Results</span>
                 <span class="link green"><i class="fa fa-check-circle" aria-hidden="true"></i> Approve Results</span>
@@ -214,7 +230,6 @@
             </tr>
 
             <tr>
-              
               <td>
                 Ama Serwaa
                 <div class="sub">00124641</div>
@@ -223,13 +238,12 @@
               <td>JHS 1</td>
               <td class="actions">
                 <span class="link"><i class="fa fa-eye" aria-hidden="true"></i> View Results</span>
-                <span class="link green"><i class="fa fa-check-circle" aria-hidden="true"></i> Approve Resulst</span>
+                <span class="link green"><i class="fa fa-check-circle" aria-hidden="true"></i> Approve Results</span>
                 <button class="menu-btn">⋯</button>
               </td>
             </tr>
 
             <tr>
-            
               <td>
                 Samuel Boateng
                 <div class="sub">00122441</div>
@@ -244,7 +258,6 @@
             </tr>
 
             <tr>
-            
               <td>
                 Aaron Smith
                 <div class="sub">00486241</div>
@@ -259,7 +272,6 @@
             </tr>
 
             <tr>
-            
               <td>
                 Kelvin Brown
                 <div class="sub">00129861</div>
@@ -274,7 +286,6 @@
             </tr>
 
             <tr>
-            
               <td>
                 David Wilson
                 <div class="sub">00824641</div>
@@ -294,7 +305,10 @@
   </div>
 
   <script src="common.js"></script>
-  <script<script src="auth.js"></script><script<script src="admin-auth.js"></script><script src="SSMP.js"></script>
+  <script src="auth.js"></script>
+  <script src="admin-auth.js"></script>
+  <script src="SSMP.js"></script>
+  <script src="Terminal-Reports.js"></script>
 </body>
 
 </html>

@@ -13,8 +13,8 @@
     <link rel="shortcut icon" href="/assets/images/logo biz.png">
     <meta name="theme-color" content="#0f2a3b">
 
-    <link rel="stylesheet" href="/css/Dashboard.css" />
   <link rel="stylesheet" href="/css/common.css" />
+    <link rel="stylesheet" href="/css/Dashboard.css" />
   <link
     href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans+Georgian:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
     rel="stylesheet" />
@@ -76,7 +76,7 @@
           ">
         <li>
           <button class="active" aria-current="page" style="margin-top: 20px"
-            onclick="window.location.href='SSMP.html'">
+            onclick="window.location.href='Dashboard.html'">
             <i class="fa fa-home" aria-hidden="true" ></i>Dashboard
           </button>
         </li>
@@ -113,20 +113,40 @@
         </li>
         <li>
           <button onclick="window.location.href='Staff-Earnings.html'">
-            <i class="fa fa-book" aria-hidden="true" ></i>Staff Earnings
+            <i class="fas fa-money-check-alt" aria-hidden="true" ></i>Staff Earnings
           </button>
         </li>
         <li>
           <button onclick="window.location.href='Exam-Timetable.html'">
-            <i class="fa fa-book" aria-hidden="true" ></i>Exams Timetable
+            <i class="fa fa-pencil" aria-hidden="true" ></i>Exams Timetable
           </button>
         </li>
         <li>
           <button onclick="window.location.href='Announcemets.html'"> 
-            <i class="fa fa-book" aria-hidden="true"></i>Announcements
+            <i class="fa fa-bullhorn" aria-hidden="true"></i>Announcements
+          </button>
+        </li>
+        <li style="margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;">
+          <button onclick="logout()" style="color: #ff6b6b;">
+            <i class="fa fa-sign-out-alt" aria-hidden="true"></i>Logout
           </button>
         </li>
       </ul>
+      
+      <div style="
+        margin-top: auto;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        text-align: center;
+        font-size: 11px;
+        color: rgba(255,255,255,0.7);
+        line-height: 1.6;
+      ">
+        <div style="margin-bottom: 5px;">© 2025 School Management System</div>
+        <div style="font-size: 10px; color: rgba(255,255,255,0.6);">
+          Developed by: Benjamin Kataboh, Kluivert Oppong, Jude Asigbey
+        </div>
+      </div>
     </div>
 
     <div class="Dashboard-section">
@@ -138,25 +158,25 @@
       </div>
       <div style="display: flex; height: 200px; margin-top: 20px">
         <div style="
-              height: 150px;
+              height: 170px;
               width: 420px;
               margin-left: 20px;
               border-radius: 20px;
-              border: 1px solid #e0e0e0;
+              border: 1px solid rgb(66, 103, 178, 0.5);
               padding: 30px;
               background-color: white;
               box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
             ">
-          <div class="welcome-div" style="display: flex; gap: 10px">
-            <div>
-              <i class="fa fa-user-circle" style="color: gray; font-size: 27px"></i>
+          <div class="welcome-div" style="display: flex; gap: 20px">
+            <div style="display: flex; align-items: center; justify-content: center;">
+              <i class="fa fa-user-circle" style="color: #4267B2; font-size: 40px"  ></i>
             </div>
 
               <div>
-                <div style="font-weight: bold; font-size: 22px">
+                <div style="font-weight: bold; font-size: 22px; padding-bottom: 5px; ">
                   Welcome, Head Master
                 </div>
-                <div id="current-date-time">Monday,November 24, 2025</div>
+                <div id="current-date-time" style="color: grey;">Monday,November 24, 2025</div>
               </div>
           </div>
 
@@ -174,49 +194,53 @@
         </div>
 
         <div style="
-              height: 150px;
+              height: 170px;
               width: 440px;
               margin-left: 20px;
               border-radius: 20px;
-              border: 1px solid #e0e0e0;
+              border: 1px solid rgb(66, 103, 178, 0.5);
               background-color: white;
               display: flex;
               flex-direction: column;
               padding: 10px;
               box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
             ">
-          <div style="height: 40px; display: flex; padding: 10px">
+          <div style="height: 75px; display: flex; padding: 10px">
             <div style="
                   display: flex;
                   justify-content: center;
                   align-items: center;
                   font-size: 30px;
                 ">
-              <i class="fa fa-calendar" aria-hidden="true" style="margin-right: 10px"></i>
+              <i class="fa fa-calendar" aria-hidden="true" style="margin-right: 20px; font-size: 40px; color:  #4267B2"></i>
+           
             </div>
             <div>
-              <div style="font-weight: bold; font-size: 22px">
+              <div style="font-weight: bold; font-size: 20px; margin-bottom: 5px;">
                 Current Term
               </div>
-              <div>2025/2026, 1st Term (2025/2026)</div>
+              <div style="color: gray;">2025/2026, 1st Term (2025/2026)</div>
             </div>
           </div>
           <div style="
                 height: 15px;
                 display: flex;
                 justify-content: space-between;
+                color:  #4267B2;
+                margin-bottom: 10px;
               ">
             <div>Term</div>
             <div>81%</div>
           </div>
-          <div style="height: 20px">
-            <progress value="80" max="100" style="height: 20px; width: 430px"></progress>
+          <div class="progress">
+            <div class="progress-fill" style="width: 80%;"></div>
           </div>
 
           <div style="
                 height: 50px;
                 display: flex;
                 justify-content: space-between;
+                color: gray;
               ">
             <div>Sep 1, 2025</div>
             <div>Dec 15,2025</div>
@@ -226,73 +250,73 @@
 
       <div class="Stats-section">
         <div class="box-styling">
-          <div style="font-size: 15px; color: gray">Total Students</div>
-          <div style="font-size: 40px">17</div>
-          <div style="color: green">
+          <div style="font-size: 15px">Total Students</div>
+          <div style="font-size: 40px; color: #4267B2">17</div>
+          <div style="color:  #4267B2">
             <i class="fa fa-graduation-cap" aria-hidden="true" style="margin-right: 10px"></i>Active Students
           </div>
         </div>
 
         <div class="box-styling">
-          <div style="color: gray">classrooms</div>
-          <div style="font-size: 40px">7</div>
-          <div style="color: blue">
+          <div>Classrooms</div>
+          <div style="font-size: 40px;color: #4267B2">7</div>
+          <div style="color:  #4267B2">
             <i class="fa fa-home" aria-hidden="true" style="margin-right: 10px"></i>Active classrooms
           </div>
         </div>
 
         <div class="box-styling">
-          <div style="color: gray">Current Term Enrollment</div>
-          <div style="font-size: 40px">17</div>
-          <div style="color: orange">
+          <div>Current Term Enrollment</div>
+          <div style="font-size: 40px; color:  #4267B2">17</div>
+          <div style="color:  #4267B2">
             <i class="fa fa-file-text" aria-hidden="true" style="margin-right: 10px"></i>2025/2026, 1st Term
             <br />(2025/2026)
           </div>
         </div>
 
         <div class="box-styling">
-          <div style="color: gray">Attendance Rate</div>
-          <div style="font-size: 40px">81.3%</div>
-          <div style="color: orange">
+          <div >Attendance Rate</div>
+          <div style="font-size: 40px; color:  #4267B2">81.3%</div>
+          <div style="color:  #4267B2">
             <i class="fa fa-tasks" aria-hidden="true" style="margin-right: 10px"></i>16 attendance sessions
           </div>
         </div>
       </div>
 
       <div class="Attendance-Tracking">
-        <div>Attendance Tracking Dashboard</div>
-        <hr style="margin-left: -10px" />
+        <div><span class="header-font">Attendance Tracking Dashboard</span></div>
+        <hr/>
 
         <div class="Attendance-stats">
-          <div class="box-styling" style="color: gray">
-            <div>Today's Attendance</div>
-            <div style="font-size: 40px">0%</div>
-            <div>0/7 classes</div>
-            <div>Nov 25,2025</div>
+          <div class="box-styling" id="today-attendance-card">
+            <div> Today's Attendance</div>
+            <div style="font-size: 40px"> <span class="sub-font" id="today-percentage">0%</span></div>
+            <div> <span class="sub-font" id="today-classes">0/0 classes</span> </div>
+            <div id="today-date">Nov 25,2025</div>
           </div>
 
-          <div class="box-styling" style="color: gray">
+          <div class="box-styling" id="week-attendance-card">
             <div>This Week</div>
-            <div style="font-size: 40px">0%</div>
-            <div>0/35 expected</div>
-            <div>Nov 24 - Nov 30,2025</div>
+            <div style="font-size: 40px"><span class="sub-font" id="week-percentage">0%</span> </div>
+            <div><span class="sub-font" id="week-expected">0/0 expected</span></div>
+            <div id="week-date-range">Nov 24 - Nov 30,2025</div>
           </div>
 
-          <div class="box-styling" style="color: gray">
+          <div class="box-styling" id="month-attendance-card">
             <div>This Month</div>
-            <div style="font-size: 40px">0%</div>
-            <div>0/-161 expected</div>
-            <div>November 2025</div>
+            <div style="font-size: 40px"><span class="sub-font" id="month-percentage">0%</span></div>
+            <div><span class="sub-font" id="month-expected">0/0 expected</span> </div>
+            <div id="month-name">November 2025</div>
           </div>
         </div>
 
-        <div class="Class-Update">
+        <div class="Class-Update" style="border: none;">
           <div>
             <h2 style="color: red">Classes Missing Attendance Today(7)</h2>
 
             <div>
               <table class="Class-Update-Table">
-                <tr style="background-color: whitesmoke">
+                <tr style="background-color: #0f2a3b; color: #ffffff;">
                   <th>CLASSES</th>
                   <th>TEACHER</th>
                   <th>LEVEL</th>
@@ -347,7 +371,7 @@
             <h2>Classes with Least Attendance</h2>
             <div>
               <table class="Class-Update-Table" style="border-radius: 10px">
-                <tr style="background-color: whitesmoke">
+                <tr style="background-color: #0f2a3b; color: #ffffff; border-radius: 10px;">
                   <th>CLASSES</th>
                   <th>TEACHER</th>
                   <th>DAYS TAKEN</th>
@@ -401,9 +425,9 @@
         <div class="User-Engagement-Dashboard">
           <h3>User Engagement Dashboard</h3>
           <hr />
-          <p style="color: green">Most Active Users(Last 30 Days)</p>
+          <p> <span class="sub-font">Most Active Users(Last 30 Days)</span></p>
           <table class="Class-Update-Table" style="border-radius: 10px">
-            <tr style="background-color: whitesmoke">
+            <tr style="background-color: #0f2a3b; color: #ffffff;">
               <th>RANK</th>
               <th>USER</th>
               <th>ROLE</th>
@@ -420,7 +444,7 @@
 
           <p style="margin-top: 20px">Recently Active Users</p>
           <table class="Class-Update-Table" style="border-radius: 10px">
-            <tr style="background-color: whitesmoke">
+            <tr style="background-color: #0f2a3b; color: #ffffff;">
               <th>USER</th>
               <th>ROLE</th>
               <th>LAST ACTIVITY</th>
@@ -458,10 +482,12 @@
             </div>
 
             <div class="first-academic-div">
-              <div>Term Progress</div>
+              <div><span class="sub-font">Term Progress</span> </div>
               <div><span class="text-col">83%</span></div>
             </div>
-            <progress value="83" max="100" style="width: 400px"></progress>
+        <div class="progress">
+          <div class="progress-fill" style="width: 80%;"></div>
+        </div>
 
             <div class="first-academic-div">
               <div>2025/2026, 1st Term</div>
@@ -478,7 +504,7 @@
               <div><span>May 1 - Jul 31</span></div>
             </div>
 
-            <p><a href="">View full academic Calendar →</a></p>
+            <p><a href=""><span class="sub-font">View full academic Calendar →</span></a></p>
           </div>
 
           <div class="right-div">
@@ -492,8 +518,10 @@
     </div>
   </div>
   </body>
+  <script src="shared-data.js"></script>
   <script src="common.js"></script>
   <script src="SSMP.js"></script>
+  <script src="Dashboard.js"></script>
 
 </html>
 

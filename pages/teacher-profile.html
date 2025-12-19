@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Profile - Teacher Portal</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo biz.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo biz.png">
+    <link rel="shortcut icon" href="/assets/images/logo biz.png">
+
+    <link rel="stylesheet" href="/css/teacher-portal.css" />
+    <link rel="stylesheet" href="/css/common.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans+Georgian:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+
+  <body>
+    <div class="header-section">
+      <div class="left-side">
+        <div class="logo-2">
+          <img src="/assets/images/logo biz.png" alt="" />
+        </div>
+        <div class="back-button">
+          <i class="fa fa-chevron-left" aria-hidden="true"></i>
+        </div>
+      </div>
+      <div class="right-side">
+        <div class="search-bar">
+          <i class="fa fa-search"></i>
+          <input type="text" placeholder="Search..." />
+        </div>
+        <div class="notification-button">
+          <i class="fa fa-bell"></i>
+        </div>
+        <div class="profile-button">
+          <i class="fa fa-user-circle"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="page">
+      <div class="Navigation-section">
+        <div style="width: 200px; display: flex; align-items: center">
+          <svg class="BI" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64px" height="64px" viewBox="0 0 64 64" version="1.1">
+            <rect fill="#030712" cx="32" width="64" height="64" cy="32" r="32"/>
+            <text x="50%" y="50%" style="color: #FFFFFF; line-height: 1;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;" alignment-baseline="middle" text-anchor="middle" font-size="28" font-weight="400" dy=".1em" dominant-baseline="middle" fill="#FFFFFF">BI</text>
+          </svg>
+          <div style="width: 2px; height: 40px; background-color: #e0e0e0; margin: 0 15px"></div>
+          <div style="display: block; margin-left: 20px">
+            <div class="active-school" style="color: grey">Teacher Portal</div>
+            <div class="school-name" style="color: grey">Bridge International</div>
+          </div>
+        </div>
+
+        <ul style="display: flex; flex-direction: column; gap: 10px; text-align: left;">
+          <li>
+            <button style="margin-top: 20px" onclick="window.location.href='teacher-dashboard.html'">
+              <i class="fa fa-home" aria-hidden="true"></i>Dashboard
+            </button>
+          </li>
+          <li>
+            <button class="active" onclick="window.location.href='teacher-profile.html'">
+              <i class="fa fa-user" aria-hidden="true"></i>My Profile
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='teacher-classes.html'">
+              <i class="fa fa-chalkboard-teacher" aria-hidden="true"></i>My Classes
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='teacher-students.html'">
+              <i class="fa fa-users" aria-hidden="true"></i>My Students
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='teacher-attendance.html'">
+              <i class="fa fa-check-circle" aria-hidden="true"></i>Attendance
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='teacher-grading.html'">
+              <i class="fa fa-graduation-cap" aria-hidden="true"></i>Grading
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='teacher-timetable.html'">
+              <i class="fa fa-calendar" aria-hidden="true"></i>My Timetable
+            </button>
+          </li>
+          <li>
+            <button onclick="window.location.href='teacher-announcements.html'">
+              <i class="fa fa-bullhorn" aria-hidden="true"></i>Announcements
+            </button>
+          </li>
+          <li style="margin-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 10px;">
+            <button onclick="logout()" style="color: #ff6b6b">
+              <i class="fa fa-sign-out-alt" aria-hidden="true"></i>Logout
+            </button>
+          </li>
+        </ul>
+        
+        <div style="
+          margin-top: auto;
+          padding-top: 20px;
+          border-top: 1px solid rgba(255,255,255,0.1);
+          text-align: center;
+          font-size: 11px;
+          color: rgba(255,255,255,0.7);
+          line-height: 1.6;
+        ">
+          <div style="margin-bottom: 5px;">© 2025 School Management System</div>
+          <div style="font-size: 10px; color: rgba(255,255,255,0.6);">
+            Developed by: Benjamin Kataboh, Kluivert Oppong, Jude Asigbey
+          </div>
+        </div>
+      </div>
+
+      <div class="Dashboard-section">
+        <div class="content-section">
+          <h2>
+            <i class="fa fa-user" style="margin-right: 10px"></i>My Profile
+          </h2>
+
+          <div style="display: grid; grid-template-columns: 300px 1fr; gap: 30px; margin-top: 20px;">
+            <div>
+              <div style="text-align: center; background: #f8f9fa; padding: 30px; border-radius: 15px;">
+                <div style="width: 150px; height: 150px; border-radius: 50%; background: #0f2a3b; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center;">
+                  <i class="fa fa-user" style="font-size: 64px; color: white"></i>
+                </div>
+                <h3 style="font-size: 20px; margin-bottom: 5px">Mr. Samuel Sarpong</h3>
+                <p style="color: #666; margin-bottom: 15px">TCH-2025-001</p>
+                <button class="btn btn-secondary" style="width: 100%">Change Photo</button>
+              </div>
+            </div>
+
+            <div>
+              <div style="display: grid; gap: 20px">
+                <div>
+                  <label style="display: block; font-weight: 600; margin-bottom: 8px; color: #666;">Full Name</label>
+                  <input type="text" value="Mr. Samuel Sarpong" style="width: 100%; padding: 12px; border: 1px solid #e0e0e0; border-radius: 8px; font-size: 14px;" readonly />
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                  <div>
+                    <label style="display: block; font-weight: 600; margin-bottom: 8px; color: #666;">Teacher ID</label>
+                    <input type="text" value="TCH-2025-001" style="width: 100%; padding: 12px; border: 1px solid #e0e0e0; border-radius: 8px; font-size: 14px;" readonly />
+                  </div>
+                  <div>
+                    <label style="display: block; font-weight: 600; margin-bottom: 8px; color: #666;">Department</label>
+                    <input type="text" value="Mathematics" style="width: 100%; padding: 12px; border: 1px solid #e0e0e0; border-radius: 8px; font-size: 14px;" readonly />
+                  </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                  <div>
+                    <label style="display: block; font-weight: 600; margin-bottom: 8px; color: #666;">Email</label>
+                    <input type="email" value="samuel.sarpong@school.com" style="width: 100%; padding: 12px; border: 1px solid #e0e0e0; border-radius: 8px; font-size: 14px;" />
+                  </div>
+                  <div>
+                    <label style="display: block; font-weight: 600; margin-bottom: 8px; color: #666;">Phone</label>
+                    <input type="tel" value="+1234567890" style="width: 100%; padding: 12px; border: 1px solid #e0e0e0; border-radius: 8px; font-size: 14px;" />
+                  </div>
+                </div>
+
+                <div>
+                  <label style="display: block; font-weight: 600; margin-bottom: 8px; color: #666;">Address</label>
+                  <textarea style="width: 100%; padding: 12px; border: 1px solid #e0e0e0; border-radius: 8px; font-size: 14px; min-height: 80px;">123 Main Street, City, State 12345</textarea>
+                </div>
+
+                <div style="margin-top: 10px">
+                  <button class="btn btn-primary">Save Changes</button>
+                  <button class="btn btn-secondary" style="margin-left: 10px">Cancel</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="teacher-auth.js"></script>
+    <script src="common.js"></script>
+    <script src="teacher-profile.js"></script>
+  </body>
+</html>
+
